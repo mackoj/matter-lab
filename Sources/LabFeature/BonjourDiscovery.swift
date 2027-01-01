@@ -16,6 +16,9 @@ struct BonjourDiscovery: MatterDiscovery {
     /// The app only controls devices: it has nothing to advertise.
     func advertise(_ advertisements: [MatterAdvertisement], port: UInt16) async throws { throw Unsupported() }
 
+    /// Each search ends with its stream.
+    func close() async {}
+
     func commissionableNodes() async throws -> AsyncStream<CommissionableNode> {
         let (stream, continuation) = AsyncStream.makeStream(of: CommissionableNode.self)
         let search = BonjourSearch(onProblem: onProblem)
@@ -46,7 +49,9 @@ struct BonjourDiscovery: MatterDiscovery {
     }
 
     static func node(_ service: BonjourSearch.Service) -> CommissionableNode? {
-        guard let discriminator = service.txt["D"].flatMap({ UInt16($0) }), !service.addresses.isEmpty else {
+        guard let discriminator = service.txt["D"].flatMap({ UInt16($0) }).flatMap({ try? Discriminator($0) }),
+            !service.addresses.isEmpty
+        else {
             return nil
         }
         let product = (service.txt["VP"] ?? "").split(separator: "+").map { UInt16($0) }

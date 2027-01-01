@@ -96,7 +96,7 @@ private struct Controls: View {
         }
         if let level = device.value(of: LevelControl.currentLevel, endpoint: endpoint) ?? nil {
             SendingSlider(title: "Brightness", value: Double(level), range: 1...254) {
-                send(LevelControl.MoveToLevelWithOnOff(level: UInt8($0), transitionTime: 5))
+                send(LevelControl.MoveToLevelWithOnOff(level: UInt8($0), transitionTime: .seconds(0.5)))
             }
         }
         if let mireds = device.value(of: ColorControl.colorTemperatureMireds, endpoint: endpoint), mireds > 0 {
@@ -105,28 +105,31 @@ private struct Controls: View {
             // Some bulbs say nothing useful here.
             let range = lower > 0 && lower < upper ? Double(lower)...Double(upper) : 153...500
             SendingSlider(title: "Warmth", value: Double(mireds), range: range) {
-                send(ColorControl.MoveToColorTemperature(mireds: UInt16($0), transitionTime: 5))
+                send(ColorControl.MoveToColorTemperature(mireds: UInt16($0), transitionTime: .seconds(0.5)))
             }
         }
         if let hue = device.value(of: ColorControl.currentHue, endpoint: endpoint),
             let saturation = device.value(of: ColorControl.currentSaturation, endpoint: endpoint)
         {
             SendingSlider(title: "Hue", value: Double(hue), range: 0...254) {
-                send(ColorControl.MoveToHueAndSaturation(hue: UInt8($0), saturation: saturation, transitionTime: 5))
+                send(
+                    ColorControl.MoveToHueAndSaturation(
+                        hue: UInt8($0), saturation: saturation, transitionTime: .seconds(0.5)))
             }
             SendingSlider(title: "Saturation", value: Double(saturation), range: 0...254) {
-                send(ColorControl.MoveToHueAndSaturation(hue: hue, saturation: UInt8($0), transitionTime: 5))
+                send(
+                    ColorControl.MoveToHueAndSaturation(hue: hue, saturation: UInt8($0), transitionTime: .seconds(0.5)))
             }
         }
         if let value = device.value(of: TemperatureMeasurement.measuredValue, endpoint: endpoint) ?? nil {
             LabeledContent("Temperature") {
                 Text(
-                    Measurement(value: Double(value) / 100, unit: UnitTemperature.celsius),
+                    Measurement(value: value.celsius, unit: UnitTemperature.celsius),
                     format: .measurement(width: .abbreviated, numberFormatStyle: .number.precision(.fractionLength(1))))
             }
         }
         if let value = device.value(of: HumidityMeasurement.measuredValue, endpoint: endpoint) ?? nil {
-            LabeledContent("Humidity", value: Double(value) / 10_000, format: .percent.precision(.fractionLength(0)))
+            LabeledContent("Humidity", value: value.percent / 100, format: .percent.precision(.fractionLength(0)))
         }
         if let value = device.value(of: BooleanState.stateValue, endpoint: endpoint) {
             LabeledContent("State", value: value ? "True (a contact is closed)" : "False (a contact is open)")
@@ -135,7 +138,7 @@ private struct Controls: View {
             LabeledContent("Presence", value: value & 1 == 1 ? "Someone is there" : "No one")
         }
         if device.has(Identify.id, endpoint: endpoint) {
-            Button("Identify", systemImage: "light.beacon.max") { send(Identify.Identify(time: 5)) }
+            Button("Identify", systemImage: "light.beacon.max") { send(Identify.Identify(time: .seconds(5))) }
         }
     }
 

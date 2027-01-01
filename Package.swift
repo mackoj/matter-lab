@@ -11,7 +11,7 @@ let package = Package(
         .executable(name: "lab-light", targets: ["lab-light"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/mackoj/swift-matter", .upToNextMinor(from: "0.5.0"))
+        .package(url: "https://github.com/mackoj/swift-matter", .upToNextMinor(from: "0.6.0"))
     ],
     targets: [
         .target(
@@ -28,6 +28,7 @@ let package = Package(
                 .product(name: "Matter", package: "swift-matter"),
                 .product(name: "MatterNIO", package: "swift-matter"),
                 .product(name: "MatterTestCredentials", package: "swift-matter"),
+                .product(name: "MatterTesting", package: "swift-matter"),
             ],
             swiftSettings: strictSettings),
         .testTarget(
@@ -37,6 +38,7 @@ let package = Package(
                 .product(name: "Matter", package: "swift-matter"),
                 .product(name: "MatterNIO", package: "swift-matter"),
                 .product(name: "MatterTestCredentials", package: "swift-matter"),
+                .product(name: "MatterTesting", package: "swift-matter"),
             ],
             swiftSettings: strictSettings),
     ],

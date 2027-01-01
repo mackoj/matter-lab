@@ -47,13 +47,14 @@ final class DeviceModel: Identifiable {
             case .unreachable:
                 if presence != .unreachable { log.add("\(record.name) doesn't answer.", .failure) }
                 presence = .unreachable
+            @unknown default: break
             }
         }
     }
 
     /// The last value heard, if the device has this attribute.
-    func value<Value>(of attribute: Attribute<Value>, endpoint: EndpointID) -> Value? {
-        values[AttributePath(attribute, endpoint: endpoint)].flatMap { try? Value(tlv: $0) }
+    func value<C: Cluster, Value>(of attribute: Attribute<C, Value>, endpoint: EndpointID) -> Value? {
+        values[.attribute(attribute, endpoint: endpoint)].flatMap { try? Value(tlv: $0) }
     }
 
     func has(_ cluster: ClusterID, endpoint: EndpointID) -> Bool {
