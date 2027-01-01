@@ -1,0 +1,75 @@
+# `MatterLab.xcodeproj` is generated from this file with `xcodegen generate` (https://github.com/yonaskolb/XcodeGen).
+# Both are committed, so that a fresh clone opens in Xcode. Change this one, never the project.
+name: MatterLab
+
+options:
+  bundleIdPrefix: fr.macko
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+
+packages:
+  matter-lab:
+    path: .
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+configFiles:
+  Debug: App/Signing.xcconfig
+  Release: App/Signing.xcconfig
+
+targets:
+  MatterLab:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: App
+        excludes: ["*.xcconfig"]
+    dependencies:
+      - package: matter-lab
+        product: LabFeature
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: fr.macko.MatterLab
+        ENABLE_HARDENED_RUNTIME: YES
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": App/MatterLab-macOS.entitlements
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Matter Lab
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+          - UIInterfaceOrientationPortraitUpsideDown
+        UIRequiresFullScreen: false
+        ITSAppUsesNonExemptEncryption: false
+        NSLocalNetworkUsageDescription: Matter Lab finds and controls the Matter devices on your network.
+        NSBonjourServices: [_matter._tcp, _matterc._udp]
+        NSCameraUsageDescription: Matter Lab reads the setup codes of devices.
+
+  # Needs `swift run lab-light` on the same Mac: see `scripts/ui-test.sh`.
+  MatterLabUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: MatterLab
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  MatterLab:
+    build:
+      targets:
+        MatterLab: all
+    test:
+      targets: [MatterLabUITests]

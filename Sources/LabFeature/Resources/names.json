@@ -1,0 +1,2877 @@
+{
+"clusters":{
+"101":{
+"attributes":{
+"0":"Membership",
+"1":"Max Membership Count",
+"2":"Max Mcast Addr Count",
+"3":"Used Mcast Addr Count",
+"4":"Fabric Under Test"
+},
+"commands":{
+"0":"Join Group",
+"1":"Leave Group",
+"3":"Update Group Key",
+"4":"Configure Auxiliary ACL",
+"5":"Groupcast Testing"
+},
+"name":"Groupcast"
+},
+"1024":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"2":"Max Measured Value",
+"3":"Tolerance",
+"4":"Light Sensor Type"
+},
+"commands":{},
+"name":"Illuminance Measurement"
+},
+"1026":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"2":"Max Measured Value",
+"3":"Tolerance"
+},
+"commands":{},
+"name":"Temperature Measurement"
+},
+"1027":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"16":"Scaled Value",
+"17":"Min Scaled Value",
+"18":"Max Scaled Value",
+"19":"Scaled Tolerance",
+"2":"Max Measured Value",
+"20":"Scale",
+"3":"Tolerance"
+},
+"commands":{},
+"name":"Pressure Measurement"
+},
+"1028":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"2":"Max Measured Value",
+"3":"Tolerance"
+},
+"commands":{},
+"name":"Flow Measurement"
+},
+"1029":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"2":"Max Measured Value",
+"3":"Tolerance"
+},
+"commands":{},
+"name":"Relative Humidity Measurement"
+},
+"1030":{
+"attributes":{
+"0":"Occupancy",
+"1":"Occupancy Sensor Type",
+"16":"PIR Occupied To Unoccupied Delay",
+"17":"PIR Unoccupied To Occupied Delay",
+"18":"PIR Unoccupied To Occupied Threshold",
+"2":"Occupancy Sensor Type Bitmap",
+"3":"Hold Time",
+"32":"Ultrasonic Occupied To Unoccupied Delay",
+"33":"Ultrasonic Unoccupied To Occupied Delay",
+"34":"Ultrasonic Unoccupied To Occupied Threshold",
+"4":"Hold Time Limits",
+"48":"Physical Contact Occupied To Unoccupied Delay",
+"49":"Physical Contact Unoccupied To Occupied Delay",
+"5":"Predicted Occupancy",
+"50":"Physical Contact Unoccupied To Occupied Threshold"
+},
+"commands":{},
+"name":"Occupancy Sensing"
+},
+"1036":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Carbon Monoxide Concentration Measurement"
+},
+"1037":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Carbon Dioxide Concentration Measurement"
+},
+"1043":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Nitrogen Dioxide Concentration Measurement"
+},
+"1045":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Ozone Concentration Measurement"
+},
+"1066":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Pm25 Concentration Measurement"
+},
+"1067":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Formaldehyde Concentration Measurement"
+},
+"1068":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Pm1 Concentration Measurement"
+},
+"1069":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Pm10 Concentration Measurement"
+},
+"1070":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Total Volatile Organic Compounds Concentration Measurement"
+},
+"1071":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Radon Concentration Measurement"
+},
+"1072":{
+"attributes":{
+"0":"Soil Moisture Measurement Limits",
+"1":"Soil Moisture Measured Value"
+},
+"commands":{},
+"name":"Soil Measurement"
+},
+"1073":{
+"attributes":{
+"0":"Human Activity Detected",
+"1":"Object Identified",
+"10":"Hold Time Limits",
+"11":"Predicted Activity",
+"12":"Sensor Fusion Supported",
+"2":"Audio Context Detected",
+"3":"Ambient Context Type",
+"4":"Ambient Context Type Supported",
+"5":"Object Count Threshold Reached",
+"6":"Object Count Config",
+"7":"Object Count",
+"8":"Simultaneous Detection Limit",
+"9":"Hold Time"
+},
+"commands":{},
+"name":"Ambient Context Sensing"
+},
+"1074":{
+"attributes":{
+"0":"Union Name",
+"1":"Union Health",
+"2":"Union Contributor List"
+},
+"commands":{},
+"name":"Ambient Sensing Union"
+},
+"1075":{
+"attributes":{
+"0":"Ranging Capabilities",
+"1":"Wi Fi Dev IK",
+"2":"BLE Device ID",
+"3":"BLT Dev IK",
+"4":"BLTCS Security Level",
+"5":"BLTCS Mode Capability",
+"6":"Session ID List"
+},
+"commands":{
+"0":"Start Ranging Request",
+"2":"Stop Ranging Request"
+},
+"name":"Proximity Ranging"
+},
+"1076":{
+"attributes":{
+"0":"Measured Value",
+"1":"Min Measured Value",
+"10":"Level Value",
+"2":"Max Measured Value",
+"3":"Peak Measured Value",
+"4":"Peak Measured Value Window",
+"5":"Average Measured Value",
+"6":"Average Measured Value Window",
+"7":"Uncertainty",
+"8":"Measurement Unit",
+"9":"Measurement Medium"
+},
+"commands":{},
+"name":"Smoke Concentration Measurement"
+},
+"1104":{
+"attributes":{
+"0":"Active Network Identities",
+"1":"Clients",
+"2":"Client Table Size"
+},
+"commands":{
+"0":"Add Client",
+"2":"Remove Client",
+"3":"Query Identity",
+"64":"Import Admin Secret",
+"65":"Export Admin Secret"
+},
+"name":"Network Identity Management"
+},
+"1105":{
+"attributes":{
+"0":"Ssid",
+"1":"Passphrase Surrogate"
+},
+"commands":{
+"0":"Network Passphrase Request"
+},
+"name":"Wi Fi Network Management"
+},
+"1106":{
+"attributes":{
+"0":"Border Router Name",
+"1":"Border Agent ID",
+"2":"Thread Version",
+"3":"Interface Enabled",
+"4":"Active Dataset Timestamp",
+"5":"Pending Dataset Timestamp"
+},
+"commands":{
+"0":"Get Active Dataset Request",
+"1":"Get Pending Dataset Request",
+"3":"Set Active Dataset Request",
+"4":"Set Pending Dataset Request"
+},
+"name":"Thread Border Router Management"
+},
+"1107":{
+"attributes":{
+"0":"Preferred Extended Pan ID",
+"1":"Thread Networks",
+"2":"Thread Network Table Size"
+},
+"commands":{
+"0":"Add Network",
+"1":"Remove Network",
+"2":"Get Operational Dataset"
+},
+"name":"Thread Network Directory"
+},
+"1109":{
+"attributes":{
+"0":"Transport",
+"1":"Scan Max Time",
+"2":"Max Sessions",
+"3":"Max Cached Results",
+"4":"Num Cached Results",
+"5":"Cache Timeout",
+"6":"Cached Results",
+"7":"Wi Fi Band"
+},
+"commands":{
+"0":"Proxy Connect Request",
+"2":"Proxy Disconnect Request",
+"3":"Proxy Scan Request",
+"5":"Proxy Back Ground Scan Start Request",
+"6":"Proxy Back Ground Scan Stop Request",
+"7":"Proxy Message Request"
+},
+"name":"Commissioning Proxy"
+},
+"113":{
+"attributes":{
+"0":"Condition",
+"1":"Degradation Direction",
+"2":"Change Indication",
+"3":"In Place Indicator",
+"4":"Last Changed Time",
+"5":"Replacement Product List"
+},
+"commands":{
+"0":"Reset Condition"
+},
+"name":"Hepa Filter Monitoring"
+},
+"114":{
+"attributes":{
+"0":"Condition",
+"1":"Degradation Direction",
+"2":"Change Indication",
+"3":"In Place Indicator",
+"4":"Last Changed Time",
+"5":"Replacement Product List"
+},
+"commands":{
+"0":"Reset Condition"
+},
+"name":"Activated Carbon Filter Monitoring"
+},
+"121":{
+"attributes":{
+"0":"Condition",
+"1":"Degradation Direction",
+"2":"Change Indication",
+"3":"In Place Indicator",
+"4":"Last Changed Time",
+"5":"Replacement Product List"
+},
+"commands":{
+"0":"Reset Condition"
+},
+"name":"Water Tank Level Monitoring"
+},
+"128":{
+"attributes":{
+"0":"Current Sensitivity Level",
+"1":"Supported Sensitivity Levels",
+"2":"Default Sensitivity Level",
+"3":"Alarms Active",
+"4":"Alarms Suppressed",
+"5":"Alarms Enabled",
+"6":"Alarms Supported",
+"7":"Sensor Fault"
+},
+"commands":{
+"0":"Suppress Alarm",
+"1":"Enable Disable Alarm"
+},
+"name":"Boolean State Configuration"
+},
+"1283":{
+"attributes":{
+"0":"MAC Address",
+"1":"Link Local Address"
+},
+"commands":{},
+"name":"Wake On Lan"
+},
+"1284":{
+"attributes":{
+"0":"Channel List",
+"1":"Lineup",
+"2":"Current Channel"
+},
+"commands":{
+"0":"Change Channel",
+"2":"Change Channel By Number",
+"3":"Skip Channel",
+"4":"Get Program Guide",
+"6":"Record Program",
+"7":"Cancel Record Program"
+},
+"name":"Channel"
+},
+"1285":{
+"attributes":{
+"0":"Target List",
+"1":"Current Target"
+},
+"commands":{
+"0":"Navigate Target"
+},
+"name":"Target Navigator"
+},
+"1286":{
+"attributes":{
+"0":"Current State",
+"1":"Start Time",
+"10":"Available Text Tracks",
+"11":"Available Commands",
+"12":"Content Info",
+"2":"Duration",
+"3":"Sampled Position",
+"4":"Playback Speed",
+"5":"Seek Range End",
+"6":"Seek Range Start",
+"7":"Active Audio Track",
+"8":"Available Audio Tracks",
+"9":"Active Text Track"
+},
+"commands":{
+"0":"Play",
+"1":"Pause",
+"11":"Seek",
+"12":"Activate Audio Track",
+"13":"Activate Text Track",
+"14":"Deactivate Text Track",
+"2":"Stop",
+"3":"Start Over",
+"4":"Previous",
+"5":"Next",
+"6":"Rewind",
+"7":"Fast Forward",
+"8":"Skip Forward",
+"9":"Skip Backward"
+},
+"name":"Media Playback"
+},
+"1287":{
+"attributes":{
+"0":"Input List",
+"1":"Current Input"
+},
+"commands":{
+"0":"Select Input",
+"1":"Show Input Status",
+"2":"Hide Input Status",
+"3":"Rename Input"
+},
+"name":"Media Input"
+},
+"1288":{
+"attributes":{},
+"commands":{
+"0":"Sleep"
+},
+"name":"Low Power"
+},
+"1289":{
+"attributes":{},
+"commands":{
+"0":"Send Key"
+},
+"name":"Keypad Input"
+},
+"129":{
+"attributes":{
+"0":"Open Duration",
+"1":"Default Open Duration",
+"10":"Level Step",
+"2":"Auto Close Time",
+"3":"Remaining Duration",
+"4":"Current State",
+"5":"Target State",
+"6":"Current Level",
+"7":"Target Level",
+"8":"Default Open Level",
+"9":"Valve Fault"
+},
+"commands":{
+"0":"Open",
+"1":"Close"
+},
+"name":"Valve Configuration And Control"
+},
+"1290":{
+"attributes":{
+"0":"Accept Header",
+"1":"Supported Streaming Protocols",
+"2":"Movable",
+"3":"Presets"
+},
+"commands":{
+"0":"Launch Content",
+"1":"Launch URL",
+"3":"Content Replication Request",
+"5":"Play Preset"
+},
+"name":"Content Launcher"
+},
+"1291":{
+"attributes":{
+"0":"Output List",
+"1":"Current Output"
+},
+"commands":{
+"0":"Select Output",
+"1":"Rename Output"
+},
+"name":"Audio Output"
+},
+"1292":{
+"attributes":{
+"0":"Catalog List",
+"1":"Current App"
+},
+"commands":{
+"0":"Launch App",
+"1":"Stop App",
+"2":"Hide App"
+},
+"name":"Application Launcher"
+},
+"1293":{
+"attributes":{
+"0":"Vendor Name",
+"1":"Vendor ID",
+"2":"Application Name",
+"3":"Product ID",
+"4":"Application",
+"5":"Status",
+"6":"Application Version",
+"7":"Allowed Vendor List"
+},
+"commands":{},
+"name":"Application Basic"
+},
+"1294":{
+"attributes":{},
+"commands":{
+"0":"Get Setup PIN",
+"2":"Login",
+"3":"Logout"
+},
+"name":"Account Login"
+},
+"1295":{
+"attributes":{
+"0":"Enabled",
+"1":"On Demand Ratings",
+"10":"Block Content Time Window",
+"2":"On Demand Rating Threshold",
+"3":"Scheduled Content Ratings",
+"4":"Scheduled Content Rating Threshold",
+"5":"Screen Daily Time",
+"6":"Remaining Screen Time",
+"7":"Block Unrated",
+"8":"Block Channel List",
+"9":"Block Application List"
+},
+"commands":{
+"0":"Update PIN",
+"1":"Reset PIN",
+"10":"Set Scheduled Content Rating Threshold",
+"11":"Add Block Channels",
+"12":"Remove Block Channels",
+"13":"Add Block Applications",
+"14":"Remove Block Applications",
+"15":"Set Block Content Time Window",
+"16":"Remove Block Content Time Window",
+"3":"Enable",
+"4":"Disable",
+"5":"Add Bonus Time",
+"6":"Set Screen Daily Time",
+"7":"Block Unrated Content",
+"8":"Unblock Unrated Content",
+"9":"Set On Demand Rating Threshold"
+},
+"name":"Content Control"
+},
+"1296":{
+"attributes":{},
+"commands":{
+"0":"Content App Message"
+},
+"name":"Content App Observer"
+},
+"1297":{
+"attributes":{
+"0":"Total Storage",
+"1":"Available Storage",
+"2":"Available Files",
+"3":"Supported Mime Types"
+},
+"commands":{
+"0":"Add File",
+"2":"Delete File",
+"3":"Request Shared Files",
+"4":"Get Shared File",
+"6":"Offer File"
+},
+"name":"Media File Management"
+},
+"1298":{
+"attributes":{
+"0":"Soft Muted",
+"1":"Physically Muted",
+"10":"Increase Volume Unmute Volume",
+"11":"Decrease Volume Unmute Policy",
+"12":"Start Up Muted",
+"13":"Start Up Volume",
+"14":"Bass",
+"15":"Mid",
+"16":"Treble",
+"17":"Min Correction",
+"18":"Max Correction",
+"2":"Volume",
+"3":"Min Device Volume",
+"4":"Max Device Volume",
+"5":"Max Device Volume DB",
+"6":"Max User Volume",
+"7":"Default Step Size",
+"8":"Set Volume Unmute Policy",
+"9":"Increase Volume Unmute Policy"
+},
+"commands":{
+"0":"Mute",
+"1":"Unmute",
+"2":"Toggle Muted",
+"3":"Set Volume",
+"4":"Increase Volume",
+"5":"Decrease Volume"
+},
+"name":"Audio Control"
+},
+"1360":{
+"attributes":{
+"0":"Max User Defined Zones",
+"1":"Max Zones",
+"2":"Zones",
+"3":"Triggers",
+"4":"Sensitivity Max",
+"5":"Sensitivity",
+"6":"Two D Cartesian Max"
+},
+"commands":{
+"0":"Create Two D Cartesian Zone",
+"2":"Update Two D Cartesian Zone",
+"3":"Remove Zone",
+"4":"Create Or Update Trigger",
+"5":"Remove Trigger"
+},
+"name":"Zone Management"
+},
+"1361":{
+"attributes":{
+"0":"Max Concurrent Encoders",
+"1":"Max Encoded Pixel Rate",
+"10":"Snapshot Capabilities",
+"11":"Max Network Bandwidth",
+"12":"Current Frame Rate",
+"13":"HDR Mode Enabled",
+"14":"Supported Stream Usages",
+"15":"Allocated Video Streams",
+"16":"Allocated Audio Streams",
+"17":"Allocated Snapshot Streams",
+"18":"Stream Usage Priorities",
+"19":"Soft Recording Privacy Mode Enabled",
+"2":"Video Sensor Params",
+"20":"Soft Livestream Privacy Mode Enabled",
+"21":"Hard Privacy Mode On",
+"22":"Night Vision",
+"23":"Night Vision Illum",
+"24":"Viewport",
+"25":"Speaker Muted",
+"26":"Speaker Volume Level",
+"27":"Speaker Max Level",
+"28":"Speaker Min Level",
+"29":"Microphone Muted",
+"3":"Night Vision Uses Infrared",
+"30":"Microphone Volume Level",
+"31":"Microphone Max Level",
+"32":"Microphone Min Level",
+"33":"Microphone AGC Enabled",
+"34":"Image Rotation",
+"35":"Image Flip Horizontal",
+"36":"Image Flip Vertical",
+"37":"Local Video Recording Enabled",
+"38":"Local Snapshot Recording Enabled",
+"39":"Status Light Enabled",
+"4":"Min Viewport Resolution",
+"40":"Status Light Brightness",
+"41":"Image Rotation Discrete Angles",
+"5":"Rate Distortion Trade Off Points",
+"6":"Max Content Buffer Size",
+"7":"Microphone Capabilities",
+"8":"Speaker Capabilities",
+"9":"Two Way Talk Support"
+},
+"commands":{
+"0":"Audio Stream Allocate",
+"10":"Snapshot Stream Deallocate",
+"11":"Set Stream Priorities",
+"12":"Capture Snapshot",
+"2":"Audio Stream Deallocate",
+"3":"Video Stream Allocate",
+"5":"Video Stream Modify",
+"6":"Video Stream Deallocate",
+"7":"Snapshot Stream Allocate",
+"9":"Snapshot Stream Modify"
+},
+"name":"Camera Av Stream Management"
+},
+"1362":{
+"attributes":{
+"0":"MPTZ Position",
+"1":"Max Presets",
+"2":"MPTZ Presets",
+"3":"DPTZ Streams",
+"4":"Zoom Max",
+"5":"Tilt Min",
+"6":"Tilt Max",
+"7":"Pan Min",
+"8":"Pan Max",
+"9":"Movement State"
+},
+"commands":{
+"0":"MPTZ Set Position",
+"1":"MPTZ Relative Move",
+"2":"MPTZ Move To Preset",
+"3":"MPTZ Save Preset",
+"4":"MPTZ Remove Preset",
+"5":"DPTZ Set Viewport",
+"6":"DPTZ Relative Move"
+},
+"name":"Camera Av Settings User Level Management"
+},
+"1363":{
+"attributes":{
+"0":"Current Sessions"
+},
+"commands":{
+"0":"Solicit Offer",
+"2":"Provide Offer",
+"4":"Provide Answer",
+"5":"Provide ICE Candidates",
+"6":"End Session"
+},
+"name":"Web RTC Transport Provider"
+},
+"1364":{
+"attributes":{
+"0":"Current Sessions"
+},
+"commands":{
+"0":"Offer",
+"1":"Answer",
+"2":"ICE Candidates",
+"3":"End"
+},
+"name":"Web RTC Transport Requestor"
+},
+"1365":{
+"attributes":{
+"0":"Supported Formats",
+"1":"Current Connections"
+},
+"commands":{
+"0":"Allocate Push Transport",
+"2":"Deallocate Push Transport",
+"3":"Modify Push Transport",
+"4":"Set Transport Status",
+"5":"Manually Trigger Transport",
+"6":"Find Transport"
+},
+"name":"Push Av Stream Transport"
+},
+"1366":{
+"attributes":{
+"0":"Installed Chime Sounds",
+"1":"Selected Chime",
+"2":"Enabled"
+},
+"commands":{
+"0":"Play Chime Sound"
+},
+"name":"Chime"
+},
+"1367":{
+"attributes":{
+"0":"Supported Ambient Contexts",
+"1":"Active Ambient Context Triggers",
+"2":"Max Analysis Stream Count",
+"3":"Current Analysis Stream Count",
+"4":"Analysis Streams",
+"5":"Tracking Enabled"
+},
+"commands":{
+"0":"Enable Context Triggers",
+"1":"Disable Context Triggers",
+"2":"Establish Analysis Stream",
+"4":"Activate Analysis Stream",
+"5":"Deactivate Analysis Stream",
+"6":"Remove Analysis Stream"
+},
+"name":"Av Analysis"
+},
+"144":{
+"attributes":{
+"0":"Power Mode",
+"1":"Number Of Measurement Types",
+"10":"Apparent Power",
+"11":"RMS Voltage",
+"12":"RMS Current",
+"13":"RMS Power",
+"14":"Frequency",
+"15":"Harmonic Currents",
+"16":"Harmonic Phases",
+"17":"Power Factor",
+"18":"Neutral Current",
+"2":"Accuracy",
+"3":"Ranges",
+"4":"Voltage",
+"5":"Active Current",
+"6":"Reactive Current",
+"7":"Apparent Current",
+"8":"Active Power",
+"9":"Reactive Power"
+},
+"commands":{},
+"name":"Electrical Power Measurement"
+},
+"145":{
+"attributes":{
+"0":"Accuracy",
+"1":"Cumulative Energy Imported",
+"2":"Cumulative Energy Exported",
+"3":"Periodic Energy Imported",
+"4":"Periodic Energy Exported",
+"5":"Cumulative Energy Reset"
+},
+"commands":{},
+"name":"Electrical Energy Measurement"
+},
+"148":{
+"attributes":{
+"0":"Heater Types",
+"1":"Heat Demand",
+"2":"Tank Volume",
+"3":"Estimated Heat Required",
+"4":"Tank Percentage",
+"5":"Boost State"
+},
+"commands":{
+"0":"Boost",
+"1":"Cancel Boost"
+},
+"name":"Water Heater Management"
+},
+"149":{
+"attributes":{
+"0":"Tariff Unit",
+"1":"Currency",
+"2":"Current Price",
+"3":"Price Forecast"
+},
+"commands":{
+"0":"Get Detailed Price Request",
+"2":"Get Detailed Forecast Request"
+},
+"name":"Commodity Price"
+},
+"151":{
+"attributes":{
+"0":"Messages",
+"1":"Active Message IDs"
+},
+"commands":{
+"0":"Present Messages Request",
+"1":"Cancel Messages Request"
+},
+"name":"Messages"
+},
+"152":{
+"attributes":{
+"0":"ESA Type",
+"1":"ESA Can Generate",
+"2":"ESA State",
+"3":"Abs Min Power",
+"4":"Abs Max Power",
+"5":"Power Adjustment Capability",
+"6":"Forecast",
+"7":"Opt Out State",
+"8":"Power Range Adjustment"
+},
+"commands":{
+"0":"Power Adjust Request",
+"1":"Cancel Power Adjust Request",
+"2":"Start Time Adjust Request",
+"3":"Pause Request",
+"4":"Resume Request",
+"5":"Modify Forecast Request",
+"6":"Request Constraint Based Forecast",
+"7":"Cancel Request",
+"8":"Power Range Adjust Request",
+"9":"Cancel Power Range Adjust Request"
+},
+"name":"Device Energy Management"
+},
+"153":{
+"attributes":{
+"0":"State",
+"1":"Supply State",
+"10":"Randomization Delay Window",
+"2":"Fault State",
+"3":"Charging Enabled Until",
+"35":"Next Charge Start Time",
+"36":"Next Charge Target Time",
+"37":"Next Charge Required Energy",
+"38":"Next Charge Target So C",
+"39":"Approximate EV Efficiency",
+"4":"Discharging Enabled Until",
+"48":"State Of Charge",
+"49":"Battery Capacity",
+"5":"Circuit Capacity",
+"50":"Vehicle ID",
+"6":"Minimum Charge Current",
+"64":"Session ID",
+"65":"Session Duration",
+"66":"Session Energy Charged",
+"67":"Session Energy Discharged",
+"7":"Maximum Charge Current",
+"8":"Maximum Discharge Current",
+"9":"User Maximum Charge Current"
+},
+"commands":{
+"1":"Disable",
+"2":"Enable Charging",
+"3":"Enable Discharging",
+"4":"Start Diagnostics",
+"5":"Set Targets",
+"6":"Get Targets",
+"7":"Clear Targets"
+},
+"name":"Energy Evse"
+},
+"155":{
+"attributes":{
+"0":"Energy Balances",
+"1":"Current Energy Balance",
+"2":"Energy Priorities",
+"3":"Low Power Mode Sensitivities",
+"4":"Current Low Power Mode Sensitivity"
+},
+"commands":{},
+"name":"Energy Preference"
+},
+"156":{
+"attributes":{
+"0":"Available Endpoints",
+"1":"Active Endpoints",
+"2":"Electrical Circuit Nodes"
+},
+"commands":{},
+"name":"Power Topology"
+},
+"157":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Energy Evse Mode"
+},
+"158":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Water Heater Mode"
+},
+"159":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Device Energy Management Mode"
+},
+"160":{
+"attributes":{
+"0":"Local Generation Available",
+"1":"Current Conditions",
+"2":"Forecast Conditions"
+},
+"commands":{},
+"name":"Electrical Grid Conditions"
+},
+"161":{
+"attributes":{
+"0":"Mask",
+"1":"Latch",
+"128":"Over Voltage Threshold",
+"129":"Under Voltage Threshold",
+"130":"Over Frequency Threshold",
+"131":"Under Frequency Threshold",
+"132":"Over Power Threshold",
+"133":"Under Power Threshold",
+"134":"Over Current Threshold",
+"135":"Under Current Threshold",
+"136":"Power Import Threshold",
+"137":"Power Export Threshold",
+"2":"State",
+"3":"Supported"
+},
+"commands":{
+"0":"Reset",
+"1":"Modify Enabled Alarms",
+"128":"Set Electrical Alarm Thresholds"
+},
+"name":"Electrical Alarm"
+},
+"162":{
+"attributes":{
+"0":"Max Continuous Current",
+"1":"Max Voltage",
+"2":"Number Of Poles",
+"3":"End Of Life",
+"4":"Service Entrance Rated"
+},
+"commands":{},
+"name":"Electrical Distribution"
+},
+"163":{
+"attributes":{
+"0":"Mask",
+"128":"Arc Cause",
+"129":"Over Load Rating",
+"130":"Over Voltage Rating",
+"131":"Surge Protection Rating",
+"132":"Short Circuit Rating",
+"133":"Residual Current Rating",
+"134":"Arc Fault Rating",
+"2":"State",
+"3":"Supported"
+},
+"commands":{
+"1":"Modify Enabled Alarms"
+},
+"name":"Electrical Protection Alarm"
+},
+"1792":{
+"attributes":{
+"0":"Tariff Info",
+"1":"Tariff Unit",
+"10":"Current Day Entry Date",
+"11":"Next Day Entry",
+"12":"Next Day Entry Date",
+"13":"Tariff Components",
+"14":"Tariff Periods",
+"15":"Current Tariff Components",
+"16":"Next Tariff Components",
+"17":"Default Randomization Offset",
+"18":"Default Randomization Type",
+"2":"Start Date",
+"3":"Day Entries",
+"4":"Day Patterns",
+"5":"Calendar Periods",
+"6":"Individual Days",
+"7":"Current Day",
+"8":"Next Day",
+"9":"Current Day Entry"
+},
+"commands":{
+"0":"Get Tariff Component",
+"1":"Get Day Entry"
+},
+"name":"Commodity Tariff"
+},
+"1872":{
+"attributes":{
+"0":"Device Directory",
+"1":"Location Directory"
+},
+"commands":{},
+"name":"Ecosystem Information"
+},
+"1873":{
+"attributes":{
+"0":"Supported Device Categories"
+},
+"commands":{
+"0":"Request Commissioning Approval",
+"1":"Commission Node"
+},
+"name":"Commissioner Control"
+},
+"1874":{
+"attributes":{
+"0":"Anchor Root CA",
+"1":"Anchor Node ID",
+"10":"Endpoint Binding List",
+"11":"Node Key Set List",
+"12":"Node ACL List",
+"13":"Node Endpoint List",
+"2":"Anchor Vendor ID",
+"3":"Friendly Name",
+"4":"Group Key Set List",
+"5":"Group List",
+"6":"Node List",
+"7":"Admin List",
+"8":"Status",
+"9":"Endpoint Group ID List"
+},
+"commands":{
+"0":"Add Key Set",
+"1":"Update Key Set",
+"10":"Refresh Node",
+"11":"Update Node",
+"12":"Remove Node",
+"13":"Update Endpoint For Node",
+"14":"Add Group ID To Endpoint For Node",
+"15":"Remove Group ID From Endpoint For Node",
+"16":"Add Binding To Endpoint For Node",
+"17":"Remove Binding From Endpoint For Node",
+"18":"Add ACL To Node",
+"19":"Remove ACL From Node",
+"2":"Remove Key Set",
+"3":"Add Group",
+"4":"Update Group",
+"5":"Remove Group",
+"6":"Add Admin",
+"7":"Update Admin",
+"8":"Remove Admin",
+"9":"Add Pending Node"
+},
+"name":"Joint Fabric Datastore"
+},
+"1875":{
+"attributes":{
+"0":"Administrator Fabric Index"
+},
+"commands":{
+"0":"ICACCSR Request",
+"2":"Add ICAC",
+"4":"Open Joint Commissioning Window",
+"5":"Transfer Anchor Request",
+"7":"Transfer Anchor Complete",
+"8":"Announce Joint Fabric Administrator"
+},
+"name":"Joint Fabric Administrator"
+},
+"2049":{
+"attributes":{
+"0":"Max Root Certificates",
+"1":"Provisioned Root Certificates",
+"2":"Max Client Certificates",
+"3":"Provisioned Client Certificates"
+},
+"commands":{
+"0":"Provision Root Certificate",
+"10":"Find Client Certificate",
+"12":"Lookup Client Certificate",
+"14":"Remove Client Certificate",
+"2":"Find Root Certificate",
+"4":"Lookup Root Certificate",
+"6":"Remove Root Certificate",
+"7":"Client CSR",
+"9":"Provision Client Certificate"
+},
+"name":"Tls Certificate Management"
+},
+"2050":{
+"attributes":{
+"0":"Max Provisioned",
+"1":"Provisioned Endpoints"
+},
+"commands":{
+"0":"Provision Endpoint",
+"2":"Find Endpoint",
+"4":"Remove Endpoint"
+},
+"name":"Tls Client Management"
+},
+"257":{
+"attributes":{
+"0":"Lock State",
+"1":"Lock Type",
+"128":"Aliro Reader Verification Key",
+"129":"Aliro Reader Group Identifier",
+"130":"Aliro Reader Group Sub Identifier",
+"131":"Aliro Expedited Transaction Supported Protocol Versions",
+"132":"Aliro Group Resolving Key",
+"133":"Aliro Supported BLEUWB Protocol Versions",
+"134":"Aliro BLE Advertising Version",
+"135":"Number Of Aliro Credential Issuer Keys Supported",
+"136":"Number Of Aliro Endpoint Keys Supported",
+"17":"Number Of Total Users Supported",
+"18":"Number Of PIN Users Supported",
+"19":"Number Of RFID Users Supported",
+"2":"Actuator Enabled",
+"20":"Number Of Week Day Schedules Supported Per User",
+"21":"Number Of Year Day Schedules Supported Per User",
+"22":"Number Of Holiday Schedules Supported",
+"23":"Max PIN Code Length",
+"24":"Min PIN Code Length",
+"25":"Max RFID Code Length",
+"26":"Min RFID Code Length",
+"27":"Credential Rules Support",
+"28":"Number Of Credentials Supported Per User",
+"3":"Door State",
+"33":"Language",
+"34":"LED Settings",
+"35":"Auto Relock Time",
+"36":"Sound Volume",
+"37":"Operating Mode",
+"38":"Supported Operating Modes",
+"39":"Default Configuration Register",
+"4":"Door Open Events",
+"40":"Enable Local Programming",
+"41":"Enable One Touch Locking",
+"42":"Enable Inside Status LED",
+"43":"Enable Privacy Mode Button",
+"44":"Local Programming Features",
+"48":"Wrong Code Entry Limit",
+"49":"User Code Temporary Disable Time",
+"5":"Door Closed Events",
+"50":"Send PIN Over The Air",
+"51":"Require PI Nfor Remote Operation",
+"53":"Expiring User Timeout",
+"6":"Open Period"
+},
+"commands":{
+"0":"Lock Door",
+"1":"Unlock Door",
+"11":"Set Week Day Schedule",
+"12":"Get Week Day Schedule",
+"13":"Clear Week Day Schedule",
+"14":"Set Year Day Schedule",
+"15":"Get Year Day Schedule",
+"16":"Clear Year Day Schedule",
+"17":"Set Holiday Schedule",
+"18":"Get Holiday Schedule",
+"19":"Clear Holiday Schedule",
+"26":"Set User",
+"27":"Get User",
+"29":"Clear User",
+"3":"Unlock With Timeout",
+"34":"Set Credential",
+"36":"Get Credential Status",
+"38":"Clear Credential",
+"39":"Unbolt Door",
+"40":"Set Aliro Reader Config",
+"41":"Clear Aliro Reader Config"
+},
+"name":"Door Lock"
+},
+"258":{
+"attributes":{
+"0":"Type",
+"1":"Physical Closed Limit Lift",
+"10":"Operational Status",
+"11":"Target Position Lift Percent100ths",
+"12":"Target Position Tilt Percent100ths",
+"13":"End Product Type",
+"14":"Current Position Lift Percent100ths",
+"15":"Current Position Tilt Percent100ths",
+"16":"Installed Open Limit Lift",
+"17":"Installed Closed Limit Lift",
+"18":"Installed Open Limit Tilt",
+"19":"Installed Closed Limit Tilt",
+"2":"Physical Closed Limit Tilt",
+"23":"Mode",
+"26":"Safety Status",
+"3":"Current Position Lift",
+"4":"Current Position Tilt",
+"5":"Number Of Actuations Lift",
+"6":"Number Of Actuations Tilt",
+"7":"Config Status",
+"8":"Current Position Lift Percentage",
+"9":"Current Position Tilt Percentage"
+},
+"commands":{
+"0":"Up Or Open",
+"1":"Down Or Close",
+"2":"Stop Motion",
+"4":"Go To Lift Value",
+"5":"Go To Lift Percentage",
+"7":"Go To Tilt Value",
+"8":"Go To Tilt Percentage"
+},
+"name":"Window Covering"
+},
+"260":{
+"attributes":{
+"0":"Countdown Time",
+"1":"Main State",
+"2":"Current Error List",
+"3":"Overall Current State",
+"4":"Overall Target State",
+"5":"Latch Control Modes"
+},
+"commands":{
+"0":"Stop",
+"1":"Move To",
+"2":"Calibrate",
+"3":"Grouped Move To"
+},
+"name":"Closure Control"
+},
+"261":{
+"attributes":{
+"0":"Current State",
+"1":"Target State",
+"10":"Modulation Type",
+"11":"Latch Control Modes",
+"2":"Resolution",
+"3":"Step Value",
+"4":"Unit",
+"5":"Unit Range",
+"6":"Limit Range",
+"7":"Translation Direction",
+"8":"Rotation Axis",
+"9":"Overflow"
+},
+"commands":{
+"0":"Set Target",
+"1":"Step",
+"2":"Grouped Set Target",
+"3":"Grouped Step"
+},
+"name":"Closure Dimension"
+},
+"28":{
+"attributes":{},
+"commands":{},
+"name":"Pulse Width Modulation"
+},
+"2822":{
+"attributes":{
+"0":"Meter Type",
+"1":"Point Of Delivery",
+"2":"Meter Serial Number",
+"3":"Protocol Version",
+"4":"Power Threshold"
+},
+"commands":{},
+"name":"Meter Identification"
+},
+"2823":{
+"attributes":{
+"0":"Metered Quantity",
+"1":"Metered Quantity Timestamp",
+"2":"Tariff Unit",
+"3":"Maximum Metered Quantities"
+},
+"commands":{},
+"name":"Commodity Metering"
+},
+"29":{
+"attributes":{
+"0":"Device Type List",
+"1":"Server List",
+"2":"Client List",
+"3":"Parts List",
+"4":"Tag List",
+"5":"Endpoint Unique ID"
+},
+"commands":{},
+"name":"Descriptor"
+},
+"3":{
+"attributes":{
+"0":"Identify Time",
+"1":"Identify Type"
+},
+"commands":{
+"0":"Identify",
+"64":"Trigger Effect"
+},
+"name":"Identify"
+},
+"30":{
+"attributes":{
+"0":"Binding"
+},
+"commands":{},
+"name":"Binding"
+},
+"31":{
+"attributes":{
+"0":"Acl",
+"1":"Extension",
+"2":"Subjects Per Access Control Entry",
+"3":"Targets Per Access Control Entry",
+"4":"Access Control Entries Per Fabric",
+"5":"Commissioning ARL",
+"6":"Arl",
+"7":"Auxiliary ACL"
+},
+"commands":{
+"0":"Review Fabric Restrictions"
+},
+"name":"Access Control"
+},
+"336":{
+"attributes":{
+"0":"Supported Areas",
+"1":"Supported Maps",
+"2":"Selected Areas",
+"3":"Current Area",
+"4":"Estimated End Time",
+"5":"Progress"
+},
+"commands":{
+"0":"Select Areas",
+"2":"Skip Area"
+},
+"name":"Service Area"
+},
+"37":{
+"attributes":{
+"0":"Action List",
+"1":"Endpoint Lists",
+"2":"Setup URL"
+},
+"commands":{
+"0":"Instant Action",
+"1":"Instant Action With Transition",
+"10":"Disable Action",
+"11":"Disable Action With Duration",
+"2":"Start Action",
+"3":"Start Action With Duration",
+"4":"Stop Action",
+"5":"Pause Action",
+"6":"Pause Action With Duration",
+"7":"Resume Action",
+"8":"Enable Action",
+"9":"Enable Action With Duration"
+},
+"name":"Actions"
+},
+"4":{
+"attributes":{
+"0":"Name Support"
+},
+"commands":{
+"0":"Add Group",
+"1":"View Group",
+"2":"Get Group Membership",
+"3":"Remove Group",
+"4":"Remove All Groups",
+"5":"Add Group If Identifying"
+},
+"name":"Groups"
+},
+"40":{
+"attributes":{
+"0":"Data Model Revision",
+"1":"Vendor Name",
+"10":"Software Version String",
+"11":"Manufacturing Date",
+"12":"Part Number",
+"13":"Product URL",
+"14":"Product Label",
+"15":"Serial Number",
+"16":"Local Config Disabled",
+"17":"Reachable",
+"18":"Unique ID",
+"19":"Capability Minima",
+"2":"Vendor ID",
+"20":"Product Appearance",
+"21":"Specification Version",
+"22":"Max Paths Per Invoke",
+"23":"Device Location",
+"24":"Configuration Version",
+"3":"Product Name",
+"4":"Product ID",
+"5":"Node Label",
+"6":"Location",
+"7":"Hardware Version",
+"8":"Hardware Version String",
+"9":"Software Version"
+},
+"commands":{
+"0":"Mfg Specific Ping"
+},
+"name":"Basic Information"
+},
+"41":{
+"attributes":{},
+"commands":{
+"0":"Query Image",
+"2":"Apply Update Request",
+"4":"Notify Update Applied"
+},
+"name":"Ota Software Update Provider"
+},
+"42":{
+"attributes":{
+"0":"Default OTA Providers",
+"1":"Update Possible",
+"2":"Update State",
+"3":"Update State Progress"
+},
+"commands":{
+"0":"Announce OTA Provider"
+},
+"name":"Ota Software Update Requestor"
+},
+"4294048773":{
+"attributes":{
+"0":"Boolean",
+"1":"Bitmap8",
+"10":"Int48u",
+"11":"Int56u",
+"12":"Int64u",
+"12288":"Read Failure Code",
+"12289":"Failure Int32 U",
+"13":"Int8s",
+"14":"Int16s",
+"15":"Int24s",
+"16":"Int32s",
+"16384":"Nullable Boolean",
+"16385":"Nullable Bitmap8",
+"16386":"Nullable Bitmap16",
+"16387":"Nullable Bitmap32",
+"16388":"Nullable Bitmap64",
+"16389":"Nullable Int8u",
+"16390":"Nullable Int16u",
+"16391":"Nullable Int24u",
+"16392":"Nullable Int32u",
+"16393":"Nullable Int40u",
+"16394":"Nullable Int48u",
+"16395":"Nullable Int56u",
+"16396":"Nullable Int64u",
+"16397":"Nullable Int8s",
+"16398":"Nullable Int16s",
+"16399":"Nullable Int24s",
+"16400":"Nullable Int32s",
+"16401":"Nullable Int40s",
+"16402":"Nullable Int48s",
+"16403":"Nullable Int56s",
+"16404":"Nullable Int64s",
+"16405":"Nullable Enum8",
+"16406":"Nullable Enum16",
+"16407":"Nullable Float Single",
+"16408":"Nullable Float Double",
+"16409":"Nullable Octet String",
+"16414":"Nullable Char String",
+"16420":"Nullable Enum Attr",
+"16421":"Nullable Struct",
+"16422":"Nullable Range Restricted Int8u",
+"16423":"Nullable Range Restricted Int8s",
+"16424":"Nullable Range Restricted Int16u",
+"16425":"Nullable Range Restricted Int16s",
+"16426":"Write Only Int8u",
+"16435":"Nullable Global Enum",
+"16436":"Nullable Global Struct",
+"17":"Int40s",
+"18":"Int48s",
+"19":"Int56s",
+"2":"Bitmap16",
+"20":"Int64s",
+"21":"Enum8",
+"22":"Enum16",
+"23":"Float Single",
+"24":"Float Double",
+"25":"Octet String",
+"254":"Unsupported Attribute Requiring Admin Privilege",
+"255":"Unsupported",
+"26":"List Int8u",
+"27":"List Octet String",
+"28":"List Struct Octet String",
+"29":"Long Octet String",
+"3":"Bitmap32",
+"30":"Char String",
+"31":"Long Char String",
+"32":"Epoch Us",
+"33":"Epoch S",
+"34":"Vendor Id",
+"35":"List Nullables And Optionals Struct",
+"36":"Enum Attr",
+"37":"Struct Attr",
+"38":"Range Restricted Int8u",
+"39":"Range Restricted Int8s",
+"4":"Bitmap64",
+"40":"Range Restricted Int16u",
+"41":"Range Restricted Int16s",
+"42":"List Long Octet String",
+"43":"List Fabric Scoped",
+"48":"Timed Write Boolean",
+"49":"General Error Boolean",
+"5":"Int8u",
+"50":"Cluster Error Boolean",
+"51":"Global Enum",
+"52":"Global Struct",
+"6":"Int16u",
+"7":"Int24u",
+"8":"Int32u",
+"9":"Int40u"
+},
+"commands":{
+"0":"Test",
+"1":"Test Not Handled",
+"10":"Test List Int8 U Argument Request",
+"11":"Test Nested Struct List Argument Request",
+"12":"Test List Nested Struct List Argument Request",
+"13":"Test List Int8 U Reverse Request",
+"14":"Test Enums Request",
+"15":"Test Nullable Optional Request",
+"16":"Test Complex Nullable Optional Request",
+"17":"Simple Struct Echo Request",
+"18":"Timed Invoke Request",
+"19":"Test Simple Optional Argument Request",
+"2":"Test Specific",
+"20":"Test Emit Test Event Request",
+"21":"Test Emit Test Fabric Scoped Event Request",
+"22":"Test Batch Helper Request",
+"23":"Test Second Batch Helper Request",
+"24":"String Echo Request",
+"25":"Global Echo Request",
+"26":"Test Check Command Flags",
+"3":"Test Unknown Command",
+"4":"Test Add Arguments",
+"4294049962":"Test Different Vendor Mei Request",
+"5":"Test Simple Argument Request",
+"6":"Test Struct Array Argument Request",
+"7":"Test Struct Argument Request",
+"8":"Test Nested Struct Argument Request",
+"9":"Test List Struct Argument Request"
+},
+"name":"Unit Testing"
+},
+"4294048774":{
+"attributes":{},
+"commands":{
+"0":"Fail At Fault",
+"1":"Fail Randomly At Fault"
+},
+"name":"Fault Injection"
+},
+"4294048800":{
+"attributes":{
+"0":"Flip Flop"
+},
+"commands":{
+"0":"Ping",
+"2":"Add Arguments"
+},
+"name":"Sample Mei"
+},
+"4294048801":{
+"attributes":{
+"0":"Test Attribute"
+},
+"commands":{},
+"name":"Test Hidden Manufacturer Specific"
+},
+"43":{
+"attributes":{
+"0":"Active Locale",
+"1":"Supported Locales"
+},
+"commands":{},
+"name":"Localization Configuration"
+},
+"44":{
+"attributes":{
+"0":"Hour Format",
+"1":"Active Calendar Type",
+"2":"Supported Calendar Types"
+},
+"commands":{},
+"name":"Time Format Localization"
+},
+"45":{
+"attributes":{
+"0":"Temperature Unit",
+"1":"Supported Temperature Units"
+},
+"commands":{},
+"name":"Unit Localization"
+},
+"46":{
+"attributes":{
+"0":"Sources"
+},
+"commands":{},
+"name":"Power Source Configuration"
+},
+"47":{
+"attributes":{
+"0":"Status",
+"1":"Order",
+"10":"Active Wired Faults",
+"11":"Bat Voltage",
+"12":"Bat Percent Remaining",
+"13":"Bat Time Remaining",
+"14":"Bat Charge Level",
+"15":"Bat Replacement Needed",
+"16":"Bat Replaceability",
+"17":"Bat Present",
+"18":"Active Bat Faults",
+"19":"Bat Replacement Description",
+"2":"Description",
+"20":"Bat Common Designation",
+"21":"Bat ANSI Designation",
+"22":"Bat IEC Designation",
+"23":"Bat Approved Chemistry",
+"24":"Bat Capacity",
+"25":"Bat Quantity",
+"26":"Bat Charge State",
+"27":"Bat Time To Full Charge",
+"28":"Bat Functional While Charging",
+"29":"Bat Charging Current",
+"3":"Wired Assessed Input Voltage",
+"30":"Active Bat Charge Faults",
+"31":"Endpoint List",
+"4":"Wired Assessed Input Frequency",
+"5":"Wired Current Type",
+"6":"Wired Assessed Current",
+"7":"Wired Nominal Voltage",
+"8":"Wired Maximum Current",
+"9":"Wired Present"
+},
+"commands":{},
+"name":"Power Source"
+},
+"48":{
+"attributes":{
+"0":"Breadcrumb",
+"1":"Basic Commissioning Info",
+"10":"Recovery Identifier",
+"11":"Network Recovery Reason",
+"12":"Is Commissioning Without Power",
+"2":"Regulatory Config",
+"3":"Location Capability",
+"4":"Supports Concurrent Connection",
+"5":"TC Accepted Version",
+"6":"TC Min Required Version",
+"7":"TC Acknowledgements",
+"8":"TC Acknowledgements Required",
+"9":"TC Update Deadline"
+},
+"commands":{
+"0":"Arm Fail Safe",
+"2":"Set Regulatory Config",
+"4":"Commissioning Complete",
+"6":"Set TC Acknowledgements"
+},
+"name":"General Commissioning"
+},
+"49":{
+"attributes":{
+"0":"Max Networks",
+"1":"Networks",
+"10":"Thread Version",
+"2":"Scan Max Time Seconds",
+"3":"Connect Max Time Seconds",
+"4":"Interface Enabled",
+"5":"Last Networking Status",
+"6":"Last Network ID",
+"7":"Last Connect Error Value",
+"8":"Supported Wi Fi Bands",
+"9":"Supported Thread Features"
+},
+"commands":{
+"0":"Scan Networks",
+"2":"Add Or Update Wi Fi Network",
+"3":"Add Or Update Thread Network",
+"4":"Remove Network",
+"6":"Connect Network",
+"8":"Reorder Network",
+"9":"Query Identity"
+},
+"name":"Network Commissioning"
+},
+"50":{
+"attributes":{},
+"commands":{
+"0":"Retrieve Logs Request"
+},
+"name":"Diagnostic Logs"
+},
+"51":{
+"attributes":{
+"0":"Network Interfaces",
+"1":"Reboot Count",
+"10":"Device Load Status",
+"2":"Up Time",
+"3":"Total Operational Hours",
+"4":"Boot Reason",
+"5":"Active Hardware Faults",
+"6":"Active Radio Faults",
+"7":"Active Network Faults",
+"8":"Test Event Triggers Enabled"
+},
+"commands":{
+"0":"Test Event Trigger",
+"1":"Time Snapshot",
+"3":"Payload Test Request"
+},
+"name":"General Diagnostics"
+},
+"512":{
+"attributes":{
+"0":"Max Pressure",
+"1":"Max Speed",
+"10":"Max Const Flow",
+"11":"Min Const Temp",
+"12":"Max Const Temp",
+"16":"Pump Status",
+"17":"Effective Operation Mode",
+"18":"Effective Control Mode",
+"19":"Capacity",
+"2":"Max Flow",
+"20":"Speed",
+"21":"Lifetime Running Hours",
+"22":"Power",
+"23":"Lifetime Energy Consumed",
+"3":"Min Const Pressure",
+"32":"Operation Mode",
+"33":"Control Mode",
+"4":"Max Const Pressure",
+"5":"Min Comp Pressure",
+"6":"Max Comp Pressure",
+"7":"Min Const Speed",
+"8":"Max Const Speed",
+"9":"Min Const Flow"
+},
+"commands":{},
+"name":"Pump Configuration And Control"
+},
+"513":{
+"attributes":{
+"0":"Local Temperature",
+"1":"Outdoor Temperature",
+"16":"Local Temperature Calibration",
+"17":"Occupied Cooling Setpoint",
+"18":"Occupied Heating Setpoint",
+"19":"Unoccupied Cooling Setpoint",
+"2":"Occupancy",
+"20":"Unoccupied Heating Setpoint",
+"21":"Min Heat Setpoint Limit",
+"22":"Max Heat Setpoint Limit",
+"23":"Min Cool Setpoint Limit",
+"24":"Max Cool Setpoint Limit",
+"25":"Min Setpoint Dead Band",
+"26":"Remote Sensing",
+"27":"Control Sequence Of Operation",
+"28":"System Mode",
+"3":"Abs Min Heat Setpoint Limit",
+"30":"Thermostat Running Mode",
+"32":"Start Of Week",
+"33":"Number Of Weekly Transitions",
+"34":"Number Of Daily Transitions",
+"35":"Temperature Setpoint Hold",
+"36":"Temperature Setpoint Hold Duration",
+"37":"Thermostat Programming Operation Mode",
+"4":"Abs Max Heat Setpoint Limit",
+"41":"Thermostat Running State",
+"48":"Setpoint Change Source",
+"49":"Setpoint Change Amount",
+"5":"Abs Min Cool Setpoint Limit",
+"50":"Setpoint Change Source Timestamp",
+"52":"Occupied Setback",
+"53":"Occupied Setback Min",
+"54":"Occupied Setback Max",
+"55":"Unoccupied Setback",
+"56":"Unoccupied Setback Min",
+"57":"Unoccupied Setback Max",
+"58":"Emergency Heat Delta",
+"6":"Abs Max Cool Setpoint Limit",
+"64":"AC Type",
+"65":"AC Capacity",
+"66":"AC Refrigerant Type",
+"67":"AC Compressor Type",
+"68":"AC Error Code",
+"69":"AC Louver Position",
+"7":"PI Cooling Demand",
+"70":"AC Coil Temperature",
+"71":"AC Capacityformat",
+"72":"Preset Types",
+"73":"Schedule Types",
+"74":"Number Of Presets",
+"75":"Number Of Schedules",
+"76":"Number Of Schedule Transitions",
+"77":"Number Of Schedule Transition Per Day",
+"78":"Active Preset Handle",
+"79":"Active Schedule Handle",
+"8":"PI Heating Demand",
+"80":"Presets",
+"81":"Schedules",
+"82":"Setpoint Hold Expiry Timestamp",
+"83":"Max Thermostat Suggestions",
+"84":"Thermostat Suggestions",
+"85":"Current Thermostat Suggestion",
+"86":"Thermostat Suggestion Not Following Reason",
+"9":"HVAC System Type Configuration"
+},
+"commands":{
+"0":"Setpoint Raise Lower",
+"1":"Set Weekly Schedule",
+"2":"Get Weekly Schedule",
+"254":"Atomic Request",
+"3":"Clear Weekly Schedule",
+"5":"Set Active Schedule Request",
+"6":"Set Active Preset Request",
+"7":"Add Thermostat Suggestion",
+"8":"Remove Thermostat Suggestion"
+},
+"name":"Thermostat"
+},
+"514":{
+"attributes":{
+"0":"Fan Mode",
+"1":"Fan Mode Sequence",
+"10":"Wind Setting",
+"11":"Airflow Direction",
+"2":"Percent Setting",
+"3":"Percent Current",
+"4":"Speed Max",
+"5":"Speed Setting",
+"6":"Speed Current",
+"7":"Rock Support",
+"8":"Rock Setting",
+"9":"Wind Support"
+},
+"commands":{
+"0":"Step"
+},
+"name":"Fan Control"
+},
+"516":{
+"attributes":{
+"0":"Temperature Display Mode",
+"1":"Keypad Lockout",
+"2":"Schedule Programming Visibility"
+},
+"commands":{},
+"name":"Thermostat User Interface Configuration"
+},
+"517":{
+"attributes":{
+"0":"Mode",
+"1":"System State",
+"10":"Optimal",
+"2":"User Setpoint",
+"3":"Min Setpoint",
+"4":"Max Setpoint",
+"5":"Step",
+"6":"Target Setpoint",
+"7":"Mist Type",
+"8":"Continuous",
+"9":"Sleep"
+},
+"commands":{
+"0":"Set Settings"
+},
+"name":"Humidistat"
+},
+"52":{
+"attributes":{
+"0":"Thread Metrics",
+"1":"Current Heap Free",
+"2":"Current Heap Used",
+"3":"Current Heap High Watermark"
+},
+"commands":{
+"0":"Reset Watermarks"
+},
+"name":"Software Diagnostics"
+},
+"53":{
+"attributes":{
+"0":"Channel",
+"1":"Routing Role",
+"10":"Weighting",
+"11":"Data Version",
+"12":"Stable Data Version",
+"13":"Leader Router Id",
+"14":"Detached Role Count",
+"15":"Child Role Count",
+"16":"Router Role Count",
+"17":"Leader Role Count",
+"18":"Attach Attempt Count",
+"19":"Partition Id Change Count",
+"2":"Network Name",
+"20":"Better Partition Attach Attempt Count",
+"21":"Parent Change Count",
+"22":"Tx Total Count",
+"23":"Tx Unicast Count",
+"24":"Tx Broadcast Count",
+"25":"Tx Ack Requested Count",
+"26":"Tx Acked Count",
+"27":"Tx No Ack Requested Count",
+"28":"Tx Data Count",
+"29":"Tx Data Poll Count",
+"3":"Pan Id",
+"30":"Tx Beacon Count",
+"31":"Tx Beacon Request Count",
+"32":"Tx Other Count",
+"33":"Tx Retry Count",
+"34":"Tx Direct Max Retry Expiry Count",
+"35":"Tx Indirect Max Retry Expiry Count",
+"36":"Tx Err Cca Count",
+"37":"Tx Err Abort Count",
+"38":"Tx Err Busy Channel Count",
+"39":"Rx Total Count",
+"4":"Extended Pan Id",
+"40":"Rx Unicast Count",
+"41":"Rx Broadcast Count",
+"42":"Rx Data Count",
+"43":"Rx Data Poll Count",
+"44":"Rx Beacon Count",
+"45":"Rx Beacon Request Count",
+"46":"Rx Other Count",
+"47":"Rx Address Filtered Count",
+"48":"Rx Dest Addr Filtered Count",
+"49":"Rx Duplicated Count",
+"5":"Mesh Local Prefix",
+"50":"Rx Err No Frame Count",
+"51":"Rx Err Unknown Neighbor Count",
+"52":"Rx Err Invalid Src Addr Count",
+"53":"Rx Err Sec Count",
+"54":"Rx Err Fcs Count",
+"55":"Rx Err Other Count",
+"56":"Active Timestamp",
+"57":"Pending Timestamp",
+"58":"Delay",
+"59":"Security Policy",
+"6":"Overrun Count",
+"60":"Channel Page0 Mask",
+"61":"Operational Dataset Components",
+"62":"Active Network Faults List",
+"63":"Ext Address",
+"64":"Rloc16",
+"7":"Neighbor Table",
+"8":"Route Table",
+"9":"Partition Id"
+},
+"commands":{
+"0":"Reset Counts"
+},
+"name":"Thread Network Diagnostics"
+},
+"54":{
+"attributes":{
+"0":"Bssid",
+"1":"Security Type",
+"10":"Packet Unicast Tx Count",
+"11":"Current Max Rate",
+"12":"Overrun Count",
+"2":"Wi Fi Version",
+"3":"Channel Number",
+"4":"Rssi",
+"5":"Beacon Lost Count",
+"6":"Beacon Rx Count",
+"7":"Packet Multicast Rx Count",
+"8":"Packet Multicast Tx Count",
+"9":"Packet Unicast Rx Count"
+},
+"commands":{
+"0":"Reset Counts"
+},
+"name":"Wi Fi Network Diagnostics"
+},
+"55":{
+"attributes":{
+"0":"PHY Rate",
+"1":"Full Duplex",
+"2":"Packet Rx Count",
+"3":"Packet Tx Count",
+"4":"Tx Err Count",
+"5":"Collision Count",
+"6":"Overrun Count",
+"7":"Carrier Detect",
+"8":"Time Since Reset"
+},
+"commands":{
+"0":"Reset Counts"
+},
+"name":"Ethernet Network Diagnostics"
+},
+"56":{
+"attributes":{
+"0":"UTC Time",
+"1":"Granularity",
+"10":"Time Zone List Max Size",
+"11":"DST Offset List Max Size",
+"12":"Supports DNS Resolve",
+"2":"Time Source",
+"3":"Trusted Time Source",
+"4":"Default NTP",
+"5":"Time Zone",
+"6":"DST Offset",
+"7":"Local Time",
+"8":"Time Zone Database",
+"9":"NTP Server Available"
+},
+"commands":{
+"0":"Set UTC Time",
+"1":"Set Trusted Time Source",
+"2":"Set Time Zone",
+"4":"Set DST Offset",
+"5":"Set Default NTP"
+},
+"name":"Time Synchronization"
+},
+"57":{
+"attributes":{
+"1":"Vendor Name",
+"10":"Software Version String",
+"11":"Manufacturing Date",
+"12":"Part Number",
+"13":"Product URL",
+"14":"Product Label",
+"15":"Serial Number",
+"17":"Reachable",
+"18":"Unique ID",
+"2":"Vendor ID",
+"20":"Product Appearance",
+"23":"Device Location",
+"24":"Configuration Version",
+"3":"Product Name",
+"4":"Product ID",
+"5":"Node Label",
+"7":"Hardware Version",
+"8":"Hardware Version String",
+"9":"Software Version"
+},
+"commands":{
+"128":"Keep Active"
+},
+"name":"Bridged Device Basic Information"
+},
+"59":{
+"attributes":{
+"0":"Number Of Positions",
+"1":"Current Position",
+"2":"Multi Press Max"
+},
+"commands":{},
+"name":"Switch"
+},
+"6":{
+"attributes":{
+"0":"On Off",
+"16384":"Global Scene Control",
+"16385":"On Time",
+"16386":"Off Wait Time",
+"16387":"Start Up On Off"
+},
+"commands":{
+"0":"Off",
+"1":"On",
+"2":"Toggle",
+"64":"Off With Effect",
+"65":"On With Recall Global Scene",
+"66":"On With Timed Off"
+},
+"name":"On Off"
+},
+"60":{
+"attributes":{
+"0":"Window Status",
+"1":"Admin Fabric Index",
+"2":"Admin Vendor Id"
+},
+"commands":{
+"0":"Open Commissioning Window",
+"1":"Open Basic Commissioning Window",
+"2":"Revoke Commissioning"
+},
+"name":"Administrator Commissioning"
+},
+"62":{
+"attributes":{
+"0":"NOCs",
+"1":"Fabrics",
+"2":"Supported Fabrics",
+"3":"Commissioned Fabrics",
+"4":"Trusted Root Certificates",
+"5":"Current Fabric Index"
+},
+"commands":{
+"0":"Attestation Request",
+"10":"Remove Fabric",
+"11":"Add Trusted Root Certificate",
+"12":"Set VID Verification Statement",
+"13":"Sign VID Verification Request",
+"2":"Certificate Chain Request",
+"4":"CSR Request",
+"6":"Add NOC",
+"7":"Update NOC",
+"9":"Update Fabric Label"
+},
+"name":"Operational Credentials"
+},
+"63":{
+"attributes":{
+"0":"Group Key Map",
+"1":"Group Table",
+"2":"Max Groups Per Fabric",
+"3":"Max Group Keys Per Fabric",
+"4":"Groupcast Adoption"
+},
+"commands":{
+"0":"Key Set Write",
+"1":"Key Set Read",
+"3":"Key Set Remove",
+"4":"Key Set Read All Indices"
+},
+"name":"Group Key Management"
+},
+"64":{
+"attributes":{
+"0":"Label List"
+},
+"commands":{},
+"name":"Fixed Label"
+},
+"65":{
+"attributes":{
+"0":"Label List"
+},
+"commands":{},
+"name":"User Label"
+},
+"66":{
+"attributes":{},
+"commands":{},
+"name":"Proxy Configuration"
+},
+"67":{
+"attributes":{},
+"commands":{},
+"name":"Proxy Discovery"
+},
+"68":{
+"attributes":{},
+"commands":{},
+"name":"Proxy Valid"
+},
+"69":{
+"attributes":{
+"0":"State Value"
+},
+"commands":{},
+"name":"Boolean State"
+},
+"70":{
+"attributes":{
+"0":"Idle Mode Duration",
+"1":"Active Mode Duration",
+"2":"Active Mode Threshold",
+"3":"Registered Clients",
+"4":"ICD Counter",
+"5":"Clients Supported Per Fabric",
+"6":"User Active Mode Trigger Hint",
+"7":"User Active Mode Trigger Instruction",
+"8":"Operating Mode",
+"9":"Maximum Check In Back Off"
+},
+"commands":{
+"0":"Register Client",
+"2":"Unregister Client",
+"3":"Stay Active Request"
+},
+"name":"Icd Management"
+},
+"72":{
+"attributes":{
+"0":"Phase List",
+"1":"Current Phase",
+"2":"Countdown Time",
+"3":"Operational State List",
+"4":"Operational State",
+"5":"Operational Error"
+},
+"commands":{
+"1":"Stop",
+"2":"Start"
+},
+"name":"Oven Cavity Operational State"
+},
+"73":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Oven Mode"
+},
+"74":{
+"attributes":{
+"0":"Supported Dryness Levels",
+"1":"Selected Dryness Level"
+},
+"commands":{},
+"name":"Laundry Dryer Controls"
+},
+"75":{
+"attributes":{
+"0":"Disabled Cabinets",
+"1":"Topology"
+},
+"commands":{},
+"name":"Temperature Controlled Cabinet Topology"
+},
+"768":{
+"attributes":{
+"0":"Current Hue",
+"1":"Current Saturation",
+"15":"Options",
+"16":"Number Of Primaries",
+"16384":"Enhanced Current Hue",
+"16385":"Enhanced Color Mode",
+"16386":"Color Loop Active",
+"16387":"Color Loop Direction",
+"16388":"Color Loop Time",
+"16389":"Color Loop Start Enhanced Hue",
+"16390":"Color Loop Stored Enhanced Hue",
+"16394":"Color Capabilities",
+"16395":"Color Temp Physical Min Mireds",
+"16396":"Color Temp Physical Max Mireds",
+"16397":"Couple Color Temp To Level Min Mireds",
+"16400":"Start Up Color Temperature Mireds",
+"17":"Primary1 X",
+"18":"Primary1 Y",
+"19":"Primary1 Intensity",
+"2":"Remaining Time",
+"21":"Primary2 X",
+"22":"Primary2 Y",
+"23":"Primary2 Intensity",
+"25":"Primary3 X",
+"26":"Primary3 Y",
+"27":"Primary3 Intensity",
+"3":"Current X",
+"32":"Primary4 X",
+"33":"Primary4 Y",
+"34":"Primary4 Intensity",
+"36":"Primary5 X",
+"37":"Primary5 Y",
+"38":"Primary5 Intensity",
+"4":"Current Y",
+"40":"Primary6 X",
+"41":"Primary6 Y",
+"42":"Primary6 Intensity",
+"48":"White Point X",
+"49":"White Point Y",
+"5":"Drift Compensation",
+"50":"Color Point RX",
+"51":"Color Point RY",
+"52":"Color Point R Intensity",
+"54":"Color Point GX",
+"55":"Color Point GY",
+"56":"Color Point G Intensity",
+"58":"Color Point BX",
+"59":"Color Point BY",
+"6":"Compensation Text",
+"60":"Color Point B Intensity",
+"7":"Color Temperature Mireds",
+"8":"Color Mode"
+},
+"commands":{
+"0":"Move To Hue",
+"1":"Move Hue",
+"10":"Move To Color Temperature",
+"2":"Step Hue",
+"3":"Move To Saturation",
+"4":"Move Saturation",
+"5":"Step Saturation",
+"6":"Move To Hue And Saturation",
+"64":"Enhanced Move To Hue",
+"65":"Enhanced Move Hue",
+"66":"Enhanced Step Hue",
+"67":"Enhanced Move To Hue And Saturation",
+"68":"Color Loop Set",
+"7":"Move To Color",
+"71":"Stop Move Step",
+"75":"Move Color Temperature",
+"76":"Step Color Temperature",
+"8":"Move Color",
+"9":"Step Color"
+},
+"name":"Color Control"
+},
+"769":{
+"attributes":{
+"0":"Physical Min Level",
+"1":"Physical Max Level",
+"16":"Min Level",
+"17":"Max Level",
+"2":"Ballast Status",
+"20":"Intrinsic Ballast Factor",
+"21":"Ballast Factor Adjustment",
+"32":"Lamp Quantity",
+"48":"Lamp Type",
+"49":"Lamp Manufacturer",
+"50":"Lamp Rated Hours",
+"51":"Lamp Burn Hours",
+"52":"Lamp Alarm Mode",
+"53":"Lamp Burn Hours Trip Point"
+},
+"commands":{},
+"name":"Ballast Configuration"
+},
+"773":{
+"attributes":{
+"0":"Available Effects",
+"1":"Current Effect ID",
+"2":"Current Speed"
+},
+"commands":{
+"0":"Start Effect",
+"1":"Stop Effect"
+},
+"name":"Dynamic Lighting"
+},
+"8":{
+"attributes":{
+"0":"Current Level",
+"1":"Remaining Time",
+"15":"Options",
+"16":"On Off Transition Time",
+"16384":"Start Up Current Level",
+"17":"On Level",
+"18":"On Transition Time",
+"19":"Off Transition Time",
+"2":"Min Level",
+"20":"Default Move Rate",
+"3":"Max Level",
+"4":"Current Frequency",
+"5":"Min Frequency",
+"6":"Max Frequency"
+},
+"commands":{
+"0":"Move To Level",
+"1":"Move",
+"2":"Step",
+"3":"Stop",
+"4":"Move To Level With On Off",
+"5":"Move With On Off",
+"6":"Step With On Off",
+"7":"Stop With On Off",
+"8":"Move To Closest Frequency"
+},
+"name":"Level Control"
+},
+"80":{
+"attributes":{
+"0":"Description",
+"1":"Standard Namespace",
+"2":"Supported Modes",
+"3":"Current Mode",
+"4":"Start Up Mode",
+"5":"On Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Mode Select"
+},
+"81":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Laundry Washer Mode"
+},
+"82":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Refrigerator And Temperature Controlled Cabinet Mode"
+},
+"83":{
+"attributes":{
+"0":"Spin Speeds",
+"1":"Spin Speed Current",
+"2":"Number Of Rinses",
+"3":"Supported Rinses"
+},
+"commands":{},
+"name":"Laundry Washer Controls"
+},
+"84":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Rvc Run Mode"
+},
+"85":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Rvc Clean Mode"
+},
+"86":{
+"attributes":{
+"0":"Temperature Setpoint",
+"1":"Min Temperature",
+"2":"Max Temperature",
+"3":"Step",
+"4":"Selected Temperature Level",
+"5":"Supported Temperature Levels"
+},
+"commands":{
+"0":"Set Temperature"
+},
+"name":"Temperature Control"
+},
+"87":{
+"attributes":{
+"0":"Mask",
+"2":"State",
+"3":"Supported"
+},
+"commands":{},
+"name":"Refrigerator Alarm"
+},
+"89":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{
+"0":"Change To Mode"
+},
+"name":"Dishwasher Mode"
+},
+"91":{
+"attributes":{
+"0":"Air Quality"
+},
+"commands":{},
+"name":"Air Quality"
+},
+"92":{
+"attributes":{
+"0":"Expressed State",
+"1":"Smoke State",
+"10":"Contamination State",
+"11":"Smoke Sensitivity Level",
+"12":"Expiry Date",
+"13":"Unmounted",
+"2":"CO State",
+"3":"Battery Alert",
+"4":"Device Muted",
+"5":"Test In Progress",
+"6":"Hardware Fault Alert",
+"7":"End Of Service Alert",
+"8":"Interconnect Smoke Alarm",
+"9":"Interconnect CO Alarm"
+},
+"commands":{
+"0":"Self Test Request"
+},
+"name":"Smoke Co Alarm"
+},
+"93":{
+"attributes":{
+"0":"Mask",
+"1":"Latch",
+"2":"State",
+"3":"Supported"
+},
+"commands":{
+"0":"Reset",
+"1":"Modify Enabled Alarms"
+},
+"name":"Dishwasher Alarm"
+},
+"94":{
+"attributes":{
+"0":"Supported Modes",
+"1":"Current Mode"
+},
+"commands":{},
+"name":"Microwave Oven Mode"
+},
+"95":{
+"attributes":{
+"0":"Cook Time",
+"1":"Max Cook Time",
+"2":"Power Setting",
+"3":"Min Power",
+"4":"Max Power",
+"5":"Power Step",
+"6":"Supported Watts",
+"7":"Selected Watt Index",
+"8":"Watt Rating"
+},
+"commands":{
+"0":"Set Cooking Parameters",
+"1":"Add More Time"
+},
+"name":"Microwave Oven Control"
+},
+"96":{
+"attributes":{
+"0":"Phase List",
+"1":"Current Phase",
+"2":"Countdown Time",
+"3":"Operational State List",
+"4":"Operational State",
+"5":"Operational Error"
+},
+"commands":{
+"0":"Pause",
+"1":"Stop",
+"2":"Start",
+"3":"Resume"
+},
+"name":"Operational State"
+},
+"97":{
+"attributes":{
+"0":"Phase List",
+"1":"Current Phase",
+"2":"Countdown Time",
+"3":"Operational State List",
+"4":"Operational State",
+"5":"Operational Error"
+},
+"commands":{
+"0":"Pause",
+"128":"Go Home",
+"3":"Resume"
+},
+"name":"Rvc Operational State"
+},
+"98":{
+"attributes":{
+"1":"Scene Table Size",
+"2":"Fabric Scene Info"
+},
+"commands":{
+"0":"Add Scene",
+"1":"View Scene",
+"2":"Remove Scene",
+"3":"Remove All Scenes",
+"4":"Store Scene",
+"5":"Recall Scene",
+"6":"Get Scene Membership",
+"64":"Copy Scene"
+},
+"name":"Scenes Management"
+}
+},
+"deviceTypes":{
+"10":"Door Lock",
+"11":"Door Lock Controller",
+"112":"Refrigerator",
+"113":"Temperature Controlled Cabinet",
+"114":"Room Air Conditioner",
+"115":"Laundry Washer",
+"116":"Robotic Vacuum Cleaner",
+"117":"Dishwasher",
+"118":"Smoke CO Alarm",
+"119":"Cook Surface",
+"120":"Cooktop",
+"121":"Microwave Oven",
+"122":"Extractor Hood",
+"123":"Oven",
+"124":"Laundry Dryer",
+"125":"Humidifier/Dehumidifier",
+"1292":"EVSE",
+"1293":"Device Energy Management",
+"1295":"Water Heater",
+"1296":"Electrical Sensor",
+"1297":"Electrical Utility Meter",
+"1298":"Meter Reference Point",
+"1299":"Electrical Energy Tariff",
+"1300":"Electrical Meter",
+"1302":"Electrical Circuit Breaker",
+"1303":"Electrical Distribution Enclosure",
+"14":"Aggregator",
+"144":"Network Infrastructure Manager",
+"145":"Thread Border Router",
+"146":"Commissioning By Proxy",
+"15":"Generic Switch",
+"17":"Power Source",
+"18":"OTA Requestor",
+"19":"Bridged Node",
+"20":"OTA Provider",
+"21":"Contact Sensor",
+"2112":"Control Bridge",
+"2128":"On/Off Sensor",
+"22":"Root Node",
+"23":"Solar Power",
+"24":"Battery Storage",
+"25":"Secondary Network Interface",
+"256":"On/Off Light",
+"257":"Dimmable Light",
+"259":"On/Off Light Switch",
+"260":"Dimmer Switch",
+"261":"Color Dimmer Switch",
+"262":"Light Sensor",
+"263":"Occupancy Sensor",
+"266":"On/Off Plug-in Unit",
+"267":"Dimmable Plug-in Unit",
+"268":"Color Temperature Light",
+"269":"Extended Color Light",
+"271":"Mounted On/Off Control",
+"272":"Mounted Dimmable Load Control",
+"304":"Joint Fabric Administrator",
+"320":"Intercom",
+"321":"Audio Doorbell",
+"322":"Camera",
+"323":"Video Doorbell",
+"324":"Floodlight Camera",
+"325":"Snapshot Camera",
+"326":"Chime",
+"327":"Camera Controller",
+"328":"Doorbell",
+"336":"Ambient Context Sensor",
+"338":"Proximity Ranger",
+"34":"Speaker",
+"35":"Casting Video Player",
+"36":"Content App",
+"39":"Mode Select",
+"40":"Basic Video Player",
+"41":"Casting Video Client",
+"42":"Video Remote Control",
+"4293984257":"Orphan Clusters",
+"4293984259":"All-clusters-app Server Example",
+"43":"Fan",
+"44":"Air Quality Sensor",
+"45":"Air Purifier",
+"514":"Window Covering",
+"515":"Window Covering Controller",
+"560":"Closure",
+"561":"Closure Panel",
+"574":"Closure Controller",
+"65":"Water Freeze Detector",
+"66":"Water Valve",
+"67":"Water Leak Detector",
+"68":"Rain Sensor",
+"69":"Soil Sensor",
+"769":"Thermostat",
+"770":"Temperature Sensor",
+"771":"Pump",
+"772":"Pump Controller",
+"773":"Pressure Sensor",
+"774":"Flow Sensor",
+"775":"Humidity Sensor",
+"777":"Heat Pump",
+"778":"Thermostat Controller"
+}
+}
