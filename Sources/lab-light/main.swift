@@ -6,26 +6,21 @@ import Foundation
 import Matter
 import MatterNIO
 import MatterTestCredentials
-
-/// Forgets everything at the end: each start is a lamp fresh from the factory.
-actor MemoryStorage: MatterStorage {
-    private var bytes: [UInt8]?
-    func load() -> [UInt8]? { bytes }
-    func save(_ bytes: [UInt8]) { self.bytes = bytes }
-}
+import MatterTesting
 
 let port = CommandLine.arguments.dropFirst().first.flatMap { UInt16($0) } ?? UDPTransport.matterPort
-let configuration = DeviceConfiguration(
+let configuration = try DeviceConfiguration(
     vendorID: .test, productID: 0x8000, vendorName: "Matter Lab", productName: "Terminal Lamp", serialNumber: "LAB-1",
-    uniqueID: "lab-light-1", passcode: 20_202_021, discriminator: 3840)
+    uniqueID: "lab-light-1", passcode: Passcode(20_202_021), discriminator: Discriminator(3840))
 let device = try await MatterDevice(
     configuration: configuration,
-    endpoints: [.colorLight(id: 1), .temperatureSensor(id: 2, value: 2150), .contactSensor(id: 3, isClosed: true)],
+    endpoints: [
+        .colorLight(id: 1), .temperatureSensor(id: 2, value: .celsius(21.5)), .contactSensor(id: 3, isClosed: true),
+    ],
     attestation: MatterTestCredentials.deviceAttestation(), transport: UDPTransport(port: port),
-    discovery: MulticastDiscovery(), storage: MemoryStorage())
-try await device.start()
+    discovery: MulticastDiscovery(), storage: InMemoryStorage())
 setvbuf(stdout, nil, _IOLBF, 0)
-print("The lamp waits for 15 minutes. Its code:", try configuration.setupPayload().manualCode)
+print("The lamp waits for 15 minutes. Its code:", configuration.setupPayload.manualCode)
 
 // Says goodbye when it is told to stop, or apps would look for it for an hour.
 let signals = [SIGINT, SIGTERM].map { number in
@@ -56,7 +51,7 @@ await withThrowingTaskGroup(of: Void.self) { group in
     // The room warms up slowly, which gives the app something to show.
     group.addTask {
         for value in Int16(2150)... {
-            try await device.set(TemperatureMeasurement.measuredValue, to: value, endpoint: 2)
+            try await device.set(TemperatureMeasurement.measuredValue, to: Temperature(rawValue: value), endpoint: 2)
             try await Task.sleep(for: .seconds(10))
         }
     }

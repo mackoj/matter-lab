@@ -2,6 +2,7 @@ import Foundation
 import Matter
 import MatterNIO
 import MatterTestCredentials
+import MatterTesting
 import Testing
 
 @testable import LabFeature
@@ -24,7 +25,7 @@ struct LabTests {
         #expect(device.record.name == "Terminal Lamp")
         try await eventually { device.presence == .online && device.endpoints.count == 3 }
         #expect(device.endpoints.map(\.id) == [0, 1, 2])
-        #expect(device.value(of: TemperatureMeasurement.measuredValue, endpoint: 2) == 2150)
+        #expect(device.value(of: TemperatureMeasurement.measuredValue, endpoint: 2) == .celsius(21.5))
 
         // When it is turned on
         await lab.send(OnOff.On(), to: device, endpoint: 1)
@@ -87,7 +88,9 @@ struct LabTests {
         let home = try await Home()
         let lab = home.lab()
         await lab.start()
-        await #expect(throws: MatterError.invalidSetupCode) { try await lab.add(code: "12345", name: "") }
+        await #expect(throws: CommissioningError.invalidCode(.unreadable)) {
+            try await lab.add(code: "12345", name: "")
+        }
         #expect(lab.devices.isEmpty)
         #expect(lab.log.entries.last?.kind == .failure)
         #expect(!lab.log.text.contains("12345"))
@@ -109,15 +112,16 @@ struct LabTests {
 }
 
 struct DiscoveryTests {
-    @Test func aServiceBecomesANode() {
+    @Test func aServiceBecomesANode() throws {
         let txt = BonjourSearch.txt(Array("\u{6}D=3840\u{e}VP=65521+32768\u{4}CM=1\u{7}DN=Lamp".utf8))
         #expect(txt == ["D": "3840", "VP": "65521+32768", "CM": "1", "DN": "Lamp"])
         let address = PeerAddress(host: "fe80::1%en0", port: 5540)
         let node = BonjourDiscovery.node(.init(addresses: [address], txt: txt))
         #expect(
-            node
+            try node
                 == CommissionableNode(
-                    discriminator: 3840, vendorID: 65521, productID: 32768, name: "Lamp", addresses: [address]))
+                    discriminator: Discriminator(3840), vendorID: 65521, productID: 32768, name: "Lamp",
+                    addresses: [address]))
     }
 
     @Test(arguments: [[], [5], [3, 68], [0], [1, 61], [255, 1, 2]] as [[UInt8]])
@@ -152,15 +156,15 @@ private struct Home {
 
     init() async throws {
         let transport = try await UDPTransport()
-        let directory = Directory()
+        let directory = InMemoryNetwork().discovery
         device = try await MatterDevice(
             configuration: DeviceConfiguration(
                 vendorID: .test, productID: 0x8000, vendorName: "Matter Lab", productName: "Terminal Lamp",
-                serialNumber: "LAB-SERIAL", uniqueID: "lab", passcode: 20_202_021, discriminator: 3840),
-            endpoints: [.colorLight(id: 1), .temperatureSensor(id: 2, value: 2150)],
+                serialNumber: "LAB-SERIAL", uniqueID: "lab", passcode: Passcode(20_202_021),
+                discriminator: Discriminator(3840)),
+            endpoints: [.colorLight(id: 1), .temperatureSensor(id: 2, value: .celsius(21.5))],
             attestation: MatterTestCredentials.deviceAttestation(), transport: transport, discovery: directory,
-            storage: MemoryStorage())
-        try await device.start()
+            storage: InMemoryStorage())
         network = { _ in Lab.Network(transport: try await UDPTransport(), discovery: directory) }
     }
 
@@ -169,40 +173,6 @@ private struct Home {
     func close(_ lab: Lab) async {
         await lab.stop()
         await device.stop()
-    }
-}
-
-private actor MemoryStorage: MatterStorage {
-    private var bytes: [UInt8]?
-    func load() -> [UInt8]? { bytes }
-    func save(_ bytes: [UInt8]) { self.bytes = bytes }
-}
-
-/// Discovery that knows one device, on this machine.
-private actor Directory: MatterDiscovery {
-    private var advertised: [MatterAdvertisement] = []
-    private var port: UInt16 = 0
-
-    func advertise(_ advertisements: [MatterAdvertisement], port: UInt16) {
-        advertised = advertisements
-        self.port = port
-    }
-
-    private var address: PeerAddress { PeerAddress(host: "::1", port: port) }
-
-    func commissionableNodes() -> AsyncStream<CommissionableNode> {
-        AsyncStream { continuation in
-            for case .commissionable(let discriminator, let vendor, let product, _, let name, _) in advertised {
-                continuation.yield(
-                    CommissionableNode(
-                        discriminator: discriminator, vendorID: vendor, productID: product, name: name,
-                        addresses: [address]))
-            }
-        }
-    }
-
-    func addresses(of node: NodeID, compressedFabricID: UInt64) -> AsyncStream<[PeerAddress]> {
-        AsyncStream { $0.yield([address]) }
     }
 }
 

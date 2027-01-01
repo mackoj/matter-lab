@@ -75,9 +75,8 @@ final class Lab {
             let network = try await makeNetwork { [weak self] problem in
                 Task { @MainActor in self?.log.add(problem, .failure) }
             }
-            let controller = MatterController(
+            let controller = await MatterController(
                 authority: authority, transport: network.transport, discovery: network.discovery)
-            await controller.start()
             state = .running(controller)
             if devices.isEmpty { devices = try storage.loadDevices().map(DeviceModel.init) }
             for device in devices { follow(device, with: controller) }
@@ -104,7 +103,7 @@ final class Lab {
     }
 
     private func controller() throws -> MatterController {
-        guard case .running(let controller) = state else { throw MatterError.closed }
+        guard case .running(let controller) = state else { throw NodeError.notRunning }
         return controller
     }
 
@@ -184,7 +183,7 @@ final class Lab {
     /// Sends a command, and logs how it went.
     func send<Command: ClusterCommand>(_ command: Command, to device: DeviceModel, endpoint: EndpointID) async {
         let start = ContinuousClock.now
-        let name = "\(Names.matter.cluster(Command.cluster)) \(Command.self)"
+        let name = "\(Names.matter.cluster(Command.Cluster.id)) \(Command.self)"
         do {
             try await controller().node(device.id).invoke(command, endpoint: endpoint)
             log.add("\(device.record.name): \(name) in \(Self.seconds(since: start)).", .success)
@@ -212,21 +211,46 @@ final class Lab {
 
 /// What went wrong, and what to do about it where that is known.
 func explain(_ error: any Error) -> String {
-    guard let error = error as? MatterError else { return error.localizedDescription }
-    return switch error {
-    case .timeout: "The device didn't answer in time."
-    case .closed: "The connection is closed."
-    case .wrongPasscode: "The setup code is not the one of this device."
-    case .invalidSetupCode: "This is not a Matter setup code: check its digits."
-    case .notFound:
+    switch error {
+    case let error as CommissioningError: explain(error)
+    case let error as NodeError: explain(error)
+    case MatterError.invalidState: "What was stored can't be read."
+    default: error.localizedDescription
+    }
+}
+
+private func explain(_ error: CommissioningError) -> String {
+    switch error {
+    case .invalidCode(.wrongDigit): "A digit of the code is wrong."
+    case .invalidCode: "This is not a Matter setup code: check its digits."
+    case .invalidNodeID: "The lab chose an identifier that is not valid."
+    case .noDeviceFound:
         "No device was found on the network. A new device has to be set up in another app first, then shared from there."
-    case .attestationFailed(let reason): "The device couldn't prove that it is genuine: \(reason)."
-    case .commissioningFailed(let step, let code, let message):
-        "The device refused \(step) with code \(code). \(message)"
-    case .status(let status, _): "The device answered with \(status)."
-    case .sessionRefused(let code): "The device refused to talk, with code \(code)."
-    case .protocolViolation(let reason): "The device answered something unexpected: \(reason)."
-    case .invalidCertificate(let reason): "A certificate is not valid: \(reason)."
-    case .invalidState: "What was stored can't be read."
+    case .wrongPasscode: "The setup code is not the one of this device."
+    case .notGenuine(let reason): "The device couldn't prove that it is genuine: \(reason)."
+    case .alreadyAdded: "This device was added already."
+    case .tooManyFabrics: "The device belongs to as many homes as it can. Remove it from another app first."
+    case .busy: "The device is busy. Try again in a few minutes."
+    case .noAnswer: "The device stopped answering on the way."
+    case .refused(let step, let code, let message): "The device refused \(step) with code \(code). \(message)"
+    case .invalidResponse(let reason): "The device answered something unexpected: \(reason)."
+    case .notRunning: "The lab is closed."
+    case .cancelled: "It was cancelled."
+    @unknown default: "\(error)"
+    }
+}
+
+private func explain(_ error: NodeError) -> String {
+    switch error {
+    case .unreachable: "The device can't be reached."
+    case .noAnswer: "The device didn't answer in time. It may have done it."
+    case .notInFabric: "The device doesn't know this app anymore. It was reset, or removed by another app."
+    case .busy: "The device is busy. Try again in a few minutes."
+    case .refused(let status, _): "The device answered with \(status)."
+    case .tooLarge: "This is too much for one message."
+    case .invalidResponse(let reason): "The device answered something unexpected: \(reason)."
+    case .notRunning: "The lab is closed."
+    case .cancelled: "It was cancelled."
+    @unknown default: "\(error)"
     }
 }
