@@ -4,12 +4,22 @@ public import SwiftUI
 /// The whole app.
 public struct RootView: View {
     @Environment(\.scenePhase) private var phase
-    @State private var lab = Lab.live()
+    @State private var lab: Lab
     @State private var selection: NodeID?
     @State private var isAdding = false
     @State private var isShowingLog = false
+    #if os(macOS)
+    @State private var agents: AgentAccess
+    @State private var isShowingAgents = false
 
-    public init() {}
+    public init() {
+        let lab = Lab.live()
+        _lab = State(initialValue: lab)
+        _agents = State(initialValue: AgentAccess(lab: lab, storage: .live()))
+    }
+    #else
+    public init() { _lab = State(initialValue: Lab.live()) }
+    #endif
 
     public var body: some View {
         NavigationSplitView {
@@ -22,6 +32,11 @@ public struct RootView: View {
                 ToolbarItem {
                     Button("Log", systemImage: "list.bullet.rectangle") { isShowingLog = true }
                 }
+                #if os(macOS)
+                ToolbarItem {
+                    Button("AI agents", systemImage: "sparkles") { isShowingAgents = true }
+                }
+                #endif
                 ToolbarItem(placement: .primaryAction) {
                     Button("Add a device", systemImage: "plus") { isAdding = true }
                 }
@@ -38,6 +53,10 @@ public struct RootView: View {
         }
         .sheet(isPresented: $isAdding) { AddDeviceView(lab: lab) }
         .sheet(isPresented: $isShowingLog) { LogView(log: lab.log) }
+        #if os(macOS)
+        .sheet(isPresented: $isShowingAgents) { AgentAccessView(agents: agents) }
+        .task { await agents.startIfWanted() }
+        #endif
         // A phone would stay on the page of a device that is gone.
         .onChange(of: lab.devices.map(\.id)) { _, ids in
             if let selection, !ids.contains(selection) { self.selection = nil }

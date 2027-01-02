@@ -9,6 +9,7 @@ An app for iPhone, iPad and Mac that tries [swift-matter](https://github.com/mac
 - **Use** it: lights in white and in color, plugs, and temperature, humidity, contact and occupancy sensors, followed live.
 - **Inspect** it: every endpoint, cluster and attribute, by name, whatever the device is.
 - **Share** it with another app, or remove it.
+- **Let AI agents use it**, on the Mac: lights and plugs, for the agents you allow.
 - **Report** what went wrong: a log with timings, and an export of what a device says, without what identifies your home.
 
 ## Try it with a real device
@@ -35,6 +36,15 @@ swift run lab-light
 
 This is a color lamp with a temperature and a contact sensor, in the terminal. Its code is `34970112332`.
 
+## Let an AI agent use your devices
+
+On the Mac, *AI agents* in the toolbar opens a [Model Context Protocol](https://modelcontextprotocol.io) server while
+the app runs. It is off until you turn it on. *Copy the command for Claude Code* gives what to paste in a terminal; any
+other client needs the address and the token.
+
+An agent can list the devices, read them, turn lights and plugs on and off, and set brightness and color. It can't add,
+remove or share a device. Only programs on the same Mac that have the token get in, and the log shows each command.
+
 ## How it is made
 
 `App/` only opens the window. Everything else is the `LabFeature` package target, where `swift test` runs it against a
@@ -42,6 +52,9 @@ lamp in the same process, over real sockets. `scripts/ui-test.sh` drives the app
 
 `BonjourDiscovery` finds devices with the system's Bonjour. An iPhone app then needs no multicast entitlement, unlike
 with swift-matter's own `MulticastDiscovery`.
+
+The server for AI agents is made with the [Swift SDK for MCP](https://github.com/modelcontextprotocol/swift-sdk), which
+only the Mac's app contains. `scripts/make-icon.sh` draws the icon.
 
 `MatterLab.xcodeproj` is generated from `project.yml` by [XcodeGen](https://github.com/yonaskolb/XcodeGen), and committed.
 

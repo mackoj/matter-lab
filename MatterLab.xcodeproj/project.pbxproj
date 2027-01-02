@@ -7,7 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		08DBB4F61E20B4E7CF143C39 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8DF32D4CBE89E5CB0BBD1012 /* Assets.xcassets */; };
 		3643F54922DE4BDA07545696 /* MatterLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9B8382F37C326627221DEB5 /* MatterLabApp.swift */; };
+		A8BDD8BC3FC4A4D8314A25E7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 587D87A1AD6CE6A7A010EA5C /* PrivacyInfo.xcprivacy */; };
 		E0EE4D27380FB0820FDE34F7 /* LabFeature in Frameworks */ = {isa = PBXBuildFile; productRef = F2E39125EE3132EE4948E038 /* LabFeature */; };
 		F607EB9181866368CACFCE97 /* LampTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE692348FE1497CCFAFC7BD6 /* LampTests.swift */; };
 /* End PBXBuildFile section */
@@ -24,13 +26,15 @@
 
 /* Begin PBXFileReference section */
 		0904253D480ED579690BEDED /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
-		2D042DC454FBEA3802FDB35E /* matter-lab */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "matter-lab"; path = .; sourceTree = SOURCE_ROOT; };
 		2F9D22B8035761DB7FDF1695 /* MatterLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MatterLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		587D87A1AD6CE6A7A010EA5C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		595B22487F401FE878CB490D /* MatterLab-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "MatterLab-macOS.entitlements"; sourceTree = "<group>"; };
 		89D8A68310CB52ADB2EB0D37 /* MatterLabUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MatterLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DF32D4CBE89E5CB0BBD1012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		973C57327850A86BA6B2A8A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		AE692348FE1497CCFAFC7BD6 /* LampTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LampTests.swift; sourceTree = "<group>"; };
 		B9B8382F37C326627221DEB5 /* MatterLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatterLabApp.swift; sourceTree = "<group>"; };
+		DCBFD5F19A1E5624B24358A0 /* matter-lab-testflight */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "matter-lab-testflight"; path = .; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,7 +61,7 @@
 		29C7C2E0700C5DFDDA267321 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
-				2D042DC454FBEA3802FDB35E /* matter-lab */,
+				DCBFD5F19A1E5624B24358A0 /* matter-lab-testflight */,
 			);
 			name = Packages;
 			sourceTree = "<group>";
@@ -83,9 +87,11 @@
 		EABC0CB119166DD9E5D36E2F /* App */ = {
 			isa = PBXGroup;
 			children = (
+				8DF32D4CBE89E5CB0BBD1012 /* Assets.xcassets */,
 				973C57327850A86BA6B2A8A3 /* Info.plist */,
 				595B22487F401FE878CB490D /* MatterLab-macOS.entitlements */,
 				B9B8382F37C326627221DEB5 /* MatterLabApp.swift */,
+				587D87A1AD6CE6A7A010EA5C /* PrivacyInfo.xcprivacy */,
 				0904253D480ED579690BEDED /* Signing.xcconfig */,
 			);
 			path = App;
@@ -117,6 +123,7 @@
 			buildConfigurationList = 49C157D5630FBECDAB8B0B44 /* Build configuration list for PBXNativeTarget "MatterLab" */;
 			buildPhases = (
 				E03653C1036F2D4D8828380B /* Sources */,
+				FF85A132136AD8A6500BDCBF /* Resources */,
 				4BCF4A0DA0341F1152059327 /* Frameworks */,
 			);
 			buildRules = (
@@ -171,6 +178,18 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF85A132136AD8A6500BDCBF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08DBB4F61E20B4E7CF143C39 /* Assets.xcassets in Resources */,
+				A8BDD8BC3FC4A4D8314A25E7 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		6B4E28989CBEE2C8F43DAABF /* Sources */ = {
@@ -249,7 +268,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.2.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -314,7 +333,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.2.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
