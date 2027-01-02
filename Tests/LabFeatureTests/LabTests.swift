@@ -137,11 +137,10 @@ struct DiscoveryTests {
 
 struct NamesTests {
     @Test func numbersHaveNames() {
-        #expect(Names.matter.cluster(OnOff.id) == "On Off")
-        #expect(Names.matter.attribute(0x0000, of: LevelControl.id) == "Current Level")
-        #expect(Names.matter.attribute(0xfffd, of: LevelControl.id) == "Revision")
-        #expect(Names.matter.deviceType(0x0015) == "Contact Sensor")
-        #expect(Names.matter.cluster(0xfff1_fc00) == "Cluster 0xFFF1FC00")
+        #expect(OnOff.id.title == "On/Off")
+        #expect(LevelControl.currentLevel.id.title(in: LevelControl.id) == "Current Level")
+        #expect(DeviceTypeID(rawValue: 0x0015).title == "Contact Sensor")
+        #expect(ClusterID(rawValue: 0xfff1_fc00).title == "Cluster 0xFFF1FC00")
     }
 }
 

@@ -7,17 +7,12 @@ import Observation
 final class DeviceModel: Identifiable {
     enum Presence { case connecting, online, unreachable }
 
-    /// One function of the device.
-    struct Endpoint: Identifiable {
-        var id: EndpointID
-        var deviceTypes: [DeviceTypeID]
-        var clusters: [ClusterID]
-    }
-
     nonisolated let id: NodeID
     var record: DeviceRecord
     private(set) var presence = Presence.connecting
     private(set) var values: [AttributePath: TLVValue] = [:]
+    /// The functions of the device.
+    private(set) var endpoints: [NodeEndpoint] = []
     private(set) var failures: [AttributePath: InteractionStatus] = [:]
     private(set) var changedAt: Date?
 
@@ -43,6 +38,7 @@ final class DeviceModel: Identifiable {
                     case .failure(let status): failures[report.path] = status
                     }
                 }
+                endpoints = NodeEndpoint.all(reportedIn: values)
             case .events: break
             case .unreachable:
                 if presence != .unreachable { log.add("\(record.name) doesn't answer.", .failure) }
@@ -58,16 +54,7 @@ final class DeviceModel: Identifiable {
     }
 
     func has(_ cluster: ClusterID, endpoint: EndpointID) -> Bool {
-        value(of: Descriptor.serverClusters, endpoint: endpoint)?.contains(cluster) ?? false
-    }
-
-    var endpoints: [Endpoint] {
-        let all = [0] + (value(of: Descriptor.parts, endpoint: 0) ?? [])
-        return Set(all).sorted().map { id in
-            Endpoint(
-                id: id, deviceTypes: (value(of: Descriptor.deviceTypes, endpoint: id) ?? []).map(\.id),
-                clusters: (value(of: Descriptor.serverClusters, endpoint: id) ?? []).sorted())
-        }
+        endpoints.first { $0.id == endpoint }?.clusters.contains(cluster) ?? false
     }
 
     func attributes(of cluster: ClusterID, endpoint: EndpointID) -> [AttributePath] {
@@ -80,13 +67,13 @@ final class DeviceModel: Identifiable {
     var report: String {
         var lines = ["\(record.name), \(presence)"]
         for endpoint in endpoints {
-            let types = endpoint.deviceTypes.map(Names.matter.deviceType).joined(separator: ", ")
+            let types = endpoint.deviceTypes.map(\.id.title).joined(separator: ", ")
             lines.append("\nEndpoint \(endpoint.id.rawValue): \(types)")
-            for cluster in endpoint.clusters {
-                lines.append("  \(Names.matter.cluster(cluster)) (\(cluster))")
+            for cluster in endpoint.clusters.sorted() {
+                lines.append("  \(cluster.title) (\(cluster))")
                 for path in attributes(of: cluster, endpoint: endpoint.id) {
                     guard let attribute = path.attribute else { continue }
-                    let name = Names.matter.attribute(attribute, of: cluster)
+                    let name = attribute.title(in: cluster)
                     let isPrivate = Self.isPrivate(path)
                     let value = values[path]?.text ?? failures[path].map { "\($0)" } ?? ""
                     lines.append("    \(name): \(isPrivate ? "(left out)" : value)")

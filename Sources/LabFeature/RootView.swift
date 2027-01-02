@@ -86,7 +86,7 @@ struct DeviceRow: View {
     }
 
     private var types: String {
-        let names = device.endpoints.filter { $0.id != 0 }.flatMap(\.deviceTypes).map(Names.matter.deviceType)
+        let names = device.endpoints.filter { $0.id != 0 }.flatMap(\.deviceTypes).map(\.id.title)
         return names.isEmpty ? "—" : names.formatted(.list(type: .and, width: .narrow))
     }
 }

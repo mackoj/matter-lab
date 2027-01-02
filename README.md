@@ -51,5 +51,5 @@ Built with Xcode 27.3; macOS 15 or iOS 18 to run it.
 
 ## License
 
-[MIT](LICENSE). The names of clusters and device types come from the Matter SDK, under the Apache License 2.0: see
-[NOTICE](NOTICE). Matter Lab is not certified by, or affiliated with, the Connectivity Standards Alliance.
+[MIT](LICENSE). The names of clusters and device types come from swift-matter, which makes them from the Matter
+SDK, under the Apache License 2.0: see [NOTICE](NOTICE). Matter Lab is not certified by, or affiliated with, the Connectivity Standards Alliance.

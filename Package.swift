@@ -11,16 +11,16 @@ let package = Package(
         .executable(name: "lab-light", targets: ["lab-light"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/mackoj/swift-matter", .upToNextMinor(from: "0.6.0"))
+        .package(url: "https://github.com/mackoj/swift-matter", .upToNextMinor(from: "0.7.0"))
     ],
     targets: [
         .target(
             name: "LabFeature",
             dependencies: [
                 .product(name: "Matter", package: "swift-matter"),
+                .product(name: "MatterClusters", package: "swift-matter"),
                 .product(name: "MatterNIO", package: "swift-matter"),
             ],
-            resources: [.process("Resources")],
             swiftSettings: strictSettings),
         .executableTarget(
             name: "lab-light",

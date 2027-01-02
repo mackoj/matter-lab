@@ -66,8 +66,8 @@ struct DeviceView: View {
         }
     }
 
-    private func title(_ endpoint: DeviceModel.Endpoint) -> String {
-        let names = endpoint.deviceTypes.map(Names.matter.deviceType).formatted(.list(type: .and, width: .narrow))
+    private func title(_ endpoint: NodeEndpoint) -> String {
+        let names = endpoint.deviceTypes.map(\.id.title).formatted(.list(type: .and, width: .narrow))
         return "\(endpoint.id.rawValue) · \(names)"
     }
 
@@ -176,12 +176,12 @@ private struct SendingSlider: View {
 
 private struct ClusterLinks: View {
     var device: DeviceModel
-    var endpoint: DeviceModel.Endpoint
+    var endpoint: NodeEndpoint
 
     var body: some View {
         DisclosureGroup("\(endpoint.clusters.count) clusters") {
-            ForEach(endpoint.clusters, id: \.self) { cluster in
-                NavigationLink(Names.matter.cluster(cluster)) {
+            ForEach(endpoint.clusters.sorted(), id: \.self) { cluster in
+                NavigationLink(cluster.title) {
                     ClusterView(device: device, endpoint: endpoint.id, cluster: cluster)
                 }
             }
@@ -198,7 +198,7 @@ private struct ClusterView: View {
     var body: some View {
         List(device.attributes(of: cluster, endpoint: endpoint), id: \.self) { path in
             VStack(alignment: .leading) {
-                Text(path.attribute.map { Names.matter.attribute($0, of: cluster) } ?? "—")
+                Text(path.attribute.map { $0.title(in: cluster) } ?? "—")
                 Group {
                     if let value = device.values[path] {
                         Text(value.text).foregroundStyle(.secondary)
@@ -210,7 +210,7 @@ private struct ClusterView: View {
                 .textSelection(.enabled)
             }
         }
-        .navigationTitle(Names.matter.cluster(cluster))
+        .navigationTitle(cluster.title)
     }
 }
 
