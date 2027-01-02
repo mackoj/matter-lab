@@ -181,14 +181,22 @@ final class Lab {
     // MARK: Using
 
     /// Sends a command, and logs how it went.
-    func send<Command: ClusterCommand>(_ command: Command, to device: DeviceModel, endpoint: EndpointID) async {
+    func send(_ command: some ClusterCommand, to device: DeviceModel, endpoint: EndpointID) async {
+        try? await perform(command, on: device, endpoint: endpoint)
+    }
+
+    /// Sends a command, logs how it went, and throws when it failed. `sender` is who asked, when it isn't the user.
+    func perform<Command: ClusterCommand>(
+        _ command: Command, on device: DeviceModel, endpoint: EndpointID, sender: String? = nil
+    ) async throws {
         let start = ContinuousClock.now
-        let name = "\(Command.Cluster.id.title) \(Command.self)"
+        let name = (sender.map { "\($0): " } ?? "") + "\(Command.Cluster.id.title) \(Command.self)"
         do {
             try await controller().node(device.id).invoke(command, endpoint: endpoint)
             log.add("\(device.record.name): \(name) in \(Self.seconds(since: start)).", .success)
         } catch {
             log.add("\(device.record.name): \(name) failed. \(explain(error))", .failure)
+            throw error
         }
     }
 

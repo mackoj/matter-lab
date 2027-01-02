@@ -148,7 +148,7 @@ struct NamesTests {
 
 /// A lamp, and where the lab finds it.
 @MainActor
-private struct Home {
+struct Home {
     let device: MatterDevice
     let storage = LabStorage.inMemory()
     let network: @Sendable (_ onProblem: @escaping @Sendable (String) -> Void) async throws -> Lab.Network
@@ -176,7 +176,7 @@ private struct Home {
 }
 
 @MainActor
-private func eventually(_ condition: () -> Bool, sourceLocation: SourceLocation = #_sourceLocation) async throws {
+func eventually(_ condition: () -> Bool, sourceLocation: SourceLocation = #_sourceLocation) async throws {
     let end = ContinuousClock.now + .seconds(20)
     while !condition() {
         guard ContinuousClock.now < end else {
