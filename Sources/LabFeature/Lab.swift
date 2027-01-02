@@ -183,7 +183,7 @@ final class Lab {
     /// Sends a command, and logs how it went.
     func send<Command: ClusterCommand>(_ command: Command, to device: DeviceModel, endpoint: EndpointID) async {
         let start = ContinuousClock.now
-        let name = "\(Names.matter.cluster(Command.Cluster.id)) \(Command.self)"
+        let name = "\(Command.Cluster.id.title) \(Command.self)"
         do {
             try await controller().node(device.id).invoke(command, endpoint: endpoint)
             log.add("\(device.record.name): \(name) in \(Self.seconds(since: start)).", .success)

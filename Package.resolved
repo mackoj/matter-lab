@@ -1,5 +1,5 @@
 {
-  "originHash" : "19020fce00385c91d5087c0993326b73de5160728fef5198a3e77a2830420223",
+  "originHash" : "004a72cd1b18d826667ec85b97c4bad1327c3f701a3f6b19b520909b7261a5d4",
   "pins" : [
     {
       "identity" : "swift-asn1",
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/mackoj/swift-matter",
       "state" : {
-        "revision" : "7cab2647345c91f3106a68701e520493dc925d98",
-        "version" : "0.6.0"
+        "revision" : "709725e4dfb2eddab87f902afcaa5fa5c97eb14f",
+        "version" : "0.7.0"
       }
     },
     {

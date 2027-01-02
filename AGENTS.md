@@ -8,4 +8,4 @@ bench: when something is awkward here, the library should change, so open an iss
 - Change `project.yml`, then run `xcodegen generate`. Never edit the project.
 - Format with the Swift 6.3 toolchain: `swiftly run swift-format format --in-place --parallel --recursive App Sources Tests UITests Package.swift +6.3`.
 - The log and the exported report never hold a setup code, a key, a serial number or a network address.
-- `names.json` comes from the SDK's Apache-licensed files only. Its `data_model/` directory forbids derived works.
+- The names of clusters, attributes and device types come from swift-matter's `MatterClusters`. A missing name is an issue there.

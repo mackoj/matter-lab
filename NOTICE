@@ -1,10 +1,10 @@
 Matter Lab
 
-Sources/LabFeature/Resources/names.json is made from two files of the Matter SDK at tag v1.6.1.0
-(https://github.com/project-chip/connectedhomeip), Copyright Project CHIP Authors, under the Apache License 2.0
-(http://www.apache.org/licenses/LICENSE-2.0):
+The app contains swift-matter (https://github.com/mackoj/swift-matter). Its clusters, and the names of clusters and device
+types, are made from two files of the Matter SDK at tag v1.6.1.0 (https://github.com/project-chip/connectedhomeip),
+Copyright Project CHIP Authors, under the Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0):
 
 - src/controller/data_model/controller-clusters.matter
 - src/app/zap-templates/zcl/data-model/chip/matter-devices.xml
 
-Names were separated into words, and everything but the names and their numbers was left out.
+swift-matter's own NOTICE has the notice of that SDK.

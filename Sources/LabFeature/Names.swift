@@ -1,36 +1,19 @@
 import Foundation
 import Matter
+import MatterClusters
 
-/// What the numbers of the protocol stand for. Unknown ones are shown as numbers.
-///
-/// The names come from the Matter SDK at version 1.6.1.0, under the Apache License 2.0: see `NOTICE`.
-struct Names: Decodable, Sendable {
-    struct Cluster: Decodable, Sendable {
-        var name: String
-        var attributes: [String: String]
-    }
-    private var clusters: [String: Cluster]
-    private var deviceTypes: [String: String]
+// What the numbers of the protocol stand for. Unknown ones are shown as numbers.
 
-    static let matter: Names = {
-        guard let url = Bundle.module.url(forResource: "names", withExtension: "json"),
-            let data = try? Data(contentsOf: url), let names = try? JSONDecoder().decode(Names.self, from: data)
-        else { return Names(clusters: [:], deviceTypes: [:]) }
-        return names
-    }()
+extension ClusterID {
+    var title: String { name ?? "Cluster \(self)" }
+}
 
-    func cluster(_ id: ClusterID) -> String { clusters["\(id.rawValue)"]?.name ?? "Cluster \(id)" }
+extension AttributeID {
+    func title(in cluster: ClusterID) -> String { name(in: cluster) ?? "Attribute \(self)" }
+}
 
-    func attribute(_ id: AttributeID, of cluster: ClusterID) -> String {
-        let globals: [UInt32: String] = [
-            0xfff8: "Generated Commands", 0xfff9: "Accepted Commands", 0xfffb: "Attributes", 0xfffc: "Features",
-            0xfffd: "Revision",
-        ]
-        return clusters["\(cluster.rawValue)"]?.attributes["\(id.rawValue)"] ?? globals[id.rawValue]
-            ?? "Attribute \(id)"
-    }
-
-    func deviceType(_ id: DeviceTypeID) -> String { deviceTypes["\(id.rawValue)"] ?? "Device type \(id)" }
+extension DeviceTypeID {
+    var title: String { name ?? "Device type \(self)" }
 }
 
 extension TLVValue {
